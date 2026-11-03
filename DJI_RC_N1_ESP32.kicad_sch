@@ -3225,12 +3225,6 @@
 		(uuid "61f363b5-732d-4858-90c7-043962c4a482")
 	)
 	(junction
-		(at 182.88 35.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "90ae226c-d969-4145-abe6-77298866aeb2")
-	)
-	(junction
 		(at 213.36 80.645)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3337,16 +3331,6 @@
 			(type default)
 		)
 		(uuid "1746d694-2f7d-4833-b357-8cc3b759cec0")
-	)
-	(wire
-		(pts
-			(xy 184.15 35.56) (xy 182.88 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "17a24782-a729-414f-93d4-d422445edaf9")
 	)
 	(wire
 		(pts
@@ -3650,16 +3634,6 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 30.48) (xy 182.88 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f88d624-fa0b-4284-b12d-3e203f8fe62c")
-	)
-	(wire
-		(pts
 			(xy 259.08 106.68) (xy 257.175 106.68)
 		)
 		(stroke
@@ -3797,6 +3771,16 @@
 			(type default)
 		)
 		(uuid "9ba0cea4-09c5-4ffa-8ccc-9a42b3a134ac")
+	)
+	(wire
+		(pts
+			(xy 184.15 35.56) (xy 178.054 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d14c53b-10e7-469b-9930-b027f2e08fb5")
 	)
 	(wire
 		(pts
@@ -3940,7 +3924,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 35.56) (xy 182.88 38.1)
+			(xy 182.88 30.48) (xy 182.88 38.1)
 		)
 		(stroke
 			(width 0)
@@ -4729,6 +4713,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "VBAT"
+		(shape input)
+		(at 178.054 35.56 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "cb1478c2-3af4-4eb2-97b1-4e0ef83c32bd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 170.654 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -7425,10 +7433,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
+		(in_bom no)
+		(on_board no)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "b0d702db-06eb-45b3-ab3f-9a65129d6883")
 		(property "Reference" "J1"
