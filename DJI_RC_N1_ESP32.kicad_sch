@@ -6078,7 +6078,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:CONN_S2B-ZR-SM4A-TFLFSN_JST"
+		(property "Footprint" "Connector_Molex:Molex_PicoBlade_53261-0271_1x02-1MP_P1.25mm_Horizontal"
 			(at 244.475 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -6089,7 +6089,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.tme.eu/Document/47639fb0f80014be1d7c7338f2cf79ed/MX-53261-0271.pdf"
 			(at 244.475 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -6496,7 +6496,7 @@
 				)
 			)
 		)
-		(property "Footprint" "footprints:CONN_S2B-ZR-SM4A-TFLFSN_JST"
+		(property "Footprint" "Connector_Molex:Molex_PicoBlade_53261-0271_1x02-1MP_P1.25mm_Horizontal"
 			(at 67.945 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -6507,7 +6507,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.tme.eu/Document/47639fb0f80014be1d7c7338f2cf79ed/MX-53261-0271.pdf"
 			(at 67.945 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -8845,7 +8845,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "6ed98995-28e6-46a6-b764-a55ecfd60cb8")
-		(property "Sheetname" "Charger and +3V3 DCDC"
+		(property "Sheetname" "Charger and +3.3 DCDC"
 			(at 88.9 51.9934 0)
 			(show_name no)
 			(do_not_autoplace no)
