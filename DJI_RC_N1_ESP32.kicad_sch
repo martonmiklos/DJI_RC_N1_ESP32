@@ -3195,6 +3195,12 @@
 		(uuid "01f9b39a-7101-4ce0-b0c9-5d31232fbe3c")
 	)
 	(junction
+		(at 182.88 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1deba27d-a660-4138-b792-0b6ac93f13e9")
+	)
+	(junction
 		(at 213.36 90.805)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3241,6 +3247,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dfe16f93-9b43-486a-b5b1-bf17660bc66b")
+	)
+	(junction
+		(at 198.12 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e6175a00-f445-4bdc-a98d-a41e386537f0")
 	)
 	(no_connect
 		(at 100.33 163.83)
@@ -3311,6 +3323,16 @@
 			(type default)
 		)
 		(uuid "118c0e31-60f8-4746-9b48-208e8b759d59")
+	)
+	(wire
+		(pts
+			(xy 182.88 35.56) (xy 184.15 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11f97009-4e4d-42e9-86a4-e40c6f0c7280")
 	)
 	(wire
 		(pts
@@ -3524,6 +3546,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.952 61.976) (xy 140.97 61.976)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cc609fc-c6ea-4766-b5ad-33dc46e25168")
+	)
+	(wire
+		(pts
 			(xy 53.975 59.055) (xy 67.31 59.055)
 		)
 		(stroke
@@ -3591,6 +3623,16 @@
 			(type default)
 		)
 		(uuid "643d1e72-8c73-4095-89f5-8273b0d1a657")
+	)
+	(wire
+		(pts
+			(xy 198.12 30.48) (xy 198.12 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "643eb5a7-a82c-45c4-a5e6-96a93857176b")
 	)
 	(wire
 		(pts
@@ -3714,6 +3756,16 @@
 	)
 	(wire
 		(pts
+			(xy 182.88 30.48) (xy 182.88 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e504f68-0705-4049-a019-401272e0e56b")
+	)
+	(wire
+		(pts
 			(xy 102.87 35.56) (xy 105.41 35.56)
 		)
 		(stroke
@@ -3774,7 +3826,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 35.56) (xy 178.054 35.56)
+			(xy 178.054 35.56) (xy 182.88 35.56)
 		)
 		(stroke
 			(width 0)
@@ -3784,7 +3836,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 30.48) (xy 194.31 30.48)
+			(xy 194.31 30.48) (xy 198.12 30.48)
 		)
 		(stroke
 			(width 0)
@@ -3824,7 +3876,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 35.56) (xy 196.85 35.56)
+			(xy 194.31 35.56) (xy 198.12 35.56)
 		)
 		(stroke
 			(width 0)
@@ -3924,16 +3976,6 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 30.48) (xy 182.88 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ba588790-1b9a-477e-a447-a37a981a663b")
-	)
-	(wire
-		(pts
 			(xy 101.6 30.48) (xy 102.87 30.48)
 		)
 		(stroke
@@ -3951,6 +3993,16 @@
 			(type default)
 		)
 		(uuid "c0e07117-4fcd-4de9-8628-54586644ff69")
+	)
+	(wire
+		(pts
+			(xy 198.12 35.56) (xy 202.692 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c59bcc0e-8dee-4892-8d16-bc5ba4ecd2af")
 	)
 	(wire
 		(pts
@@ -4225,30 +4277,6 @@
 		(uuid "018c7b27-bf86-4b81-89e1-ffcae1c1f27c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 87.41 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "BTN_PWR_MCU"
-		(shape output)
-		(at 196.85 30.48 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0345f2f4-4a50-4506-be7a-4b3ab833f596")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 213.3818 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4670,7 +4698,7 @@
 	)
 	(global_label "BTN_PWR"
 		(shape output)
-		(at 196.85 35.56 0)
+		(at 202.692 35.56 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4680,7 +4708,7 @@
 		)
 		(uuid "c799c517-73b7-4a47-924f-240a4b432364")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 208.3623 35.56 0)
+			(at 214.2043 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4933,84 +4961,6 @@
 			(project "DJI_RC_N1_ESP32"
 				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
 					(reference "#PWR042")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 182.88 38.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "05d18937-3bbb-47f4-95c8-3f00801ccaf1")
-		(property "Reference" "#PWR013"
-			(at 182.88 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 182.88 42.545 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 182.88 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 182.88 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 182.88 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0075fb95-7ce0-4f2f-bace-72ef62f81823")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -8877,6 +8827,16 @@
 				(justify right)
 			)
 		)
+		(pin "PWR_BTN_PRESSED" output
+			(at 123.825 61.976 0)
+			(uuid "a7700533-5b8f-4228-9410-763d7b4bd5d0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "DJI_RC_N1_ESP32"
 				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
@@ -8921,6 +8881,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "BTN_PWR_MCU" input
+			(at 140.97 61.976 180)
+			(uuid "a3bb2adf-573c-4a25-a4e8-d02bf13cea72")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
