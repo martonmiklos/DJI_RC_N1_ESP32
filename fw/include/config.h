@@ -43,4 +43,9 @@ static const int8_t AXIS_DIR[AXIS_COUNT] = { +1, +1, +1, +1, +1 };
 #define LEGO_LEFT_PORT          0         // port A
 #define LEGO_RIGHT_PORT         1         // port B
 #define LEGO_LEFT_DIR           (+1)
-#define LEGO_RIGHT_DIR          (-1)      // motors are mirrored on a tank chassis
+#define LEGO_RIGHT_DIR          (+1)
+// 42140 drives on both sides. Directions and ports above are for the orange side
+// up; the hub accelerometer tells when it is flipped (4096 = 1 g).
+#define LEGO_ORANGE_UP_Z_SIGN   (-1)      // sign of the Z acceleration, orange side up
+#define LEGO_FLIP_THRESHOLD     2000      // |Z| below this: on its edge, keep the last side
+#define LEGO_FLIP_STABLE_MS     250

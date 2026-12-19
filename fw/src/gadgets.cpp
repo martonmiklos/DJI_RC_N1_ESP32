@@ -151,8 +151,29 @@ constexpr uint8_t BrandbaseDriver::IDLE[16], BrandbaseDriver::FWD[16], Brandbase
 
 // ---- LEGO Powered Up hub (LWP3), tank steering ----
 class LegoHubDriver : public GadgetDriver {
+    static constexpr uint8_t PORT_ACCEL = 0x61;   // Technic hub accelerometer, mode 0: 3x int16
+    static volatile int16_t s_accZ;         // written by the NimBLE host task
+
     int8_t   m_left = 127, m_right = 127;   // 127 = "nothing sent yet"
     uint32_t m_lastSend = 0;
+    bool     m_flipped = false;
+    uint32_t m_sideSince = 0;               // start of a pending side change, 0 = none
+
+    void updateSide()
+    {
+        int z = s_accZ * LEGO_ORANGE_UP_Z_SIGN;
+        bool flipped = m_flipped;
+        if (z > LEGO_FLIP_THRESHOLD) flipped = false;
+        else if (z < -LEGO_FLIP_THRESHOLD) flipped = true;
+        if (flipped == m_flipped) { m_sideSince = 0; return; }
+        uint32_t now = millis();
+        if (!m_sideSince) m_sideSince = now | 1;
+        else if (now - m_sideSince >= LEGO_FLIP_STABLE_MS) {
+            m_flipped = flipped;
+            m_sideSince = 0;
+            DBG.printf("LEGO: %s side up\n", flipped ? "blue" : "orange");
+        }
+    }
 
     void startPower(uint8_t port, int8_t power)
     {
@@ -174,7 +195,15 @@ public:
         m_chr = svc->getCharacteristic("00001624-1212-efde-1623-785feabcd123");
         if (!m_chr) return false;
         if (m_chr->canNotify())
-            m_chr->subscribe(true, [](NimBLERemoteCharacteristic*, uint8_t*, size_t, bool) {});
+            m_chr->subscribe(true, [](NimBLERemoteCharacteristic*, uint8_t* d, size_t n, bool) {
+                // Port Value (Single) of the accelerometer: x, y, z
+                if (n >= 10 && d[2] == 0x45 && d[3] == PORT_ACCEL)
+                    s_accZ = (int16_t)(d[8] | (d[9] << 8));
+            });
+        // accelerometer mode 0, notify on a change of 400 (~0.1 g)
+        s_accZ = 0;
+        uint8_t acc[10] = { 10, 0x00, 0x41, PORT_ACCEL, 0x00, 0x90, 0x01, 0x00, 0x00, 1 };
+        write(acc, sizeof(acc));
         // hub status LED (port 0x32 on the Technic hub) -> green
         uint8_t led[8] = { 8, 0x00, 0x81, 0x32, 0x10, 0x51, 0x00, 6 };
         write(led, sizeof(led));
@@ -182,8 +211,12 @@ public:
     }
     void send(const Controls& c) override
     {
-        int8_t l = toPower(c.leftTrack(), LEGO_LEFT_DIR);
-        int8_t r = toPower(c.rightTrack(), LEGO_RIGHT_DIR);
+        updateSide();
+        // Blue side up the motors swap sides, the direction stays (tested on the 42140)
+        float left  = m_flipped ? c.rightTrack() : c.leftTrack();
+        float right = m_flipped ? c.leftTrack()  : c.rightTrack();
+        int8_t l = toPower(left, LEGO_LEFT_DIR);
+        int8_t r = toPower(right, LEGO_RIGHT_DIR);
         uint32_t now = millis();
         bool refresh = now - m_lastSend > 500;
         if (l != m_left || refresh)  { startPower(LEGO_LEFT_PORT, l);  m_left = l; }
@@ -196,6 +229,8 @@ public:
         startPower(LEGO_RIGHT_PORT, 0);
     }
 };
+
+volatile int16_t LegoHubDriver::s_accZ = 0;
 
 static GadgetDriver* createDriver(GadgetType t)
 {
