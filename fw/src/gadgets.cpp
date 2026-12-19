@@ -5,7 +5,7 @@
 //  * Shell / Brandbase Nissan Formula E (name "QCAR..."): pre-encrypted 16 byte
 //    commands to d44bc439-...-600 (see github.com/martonmiklos/sailfish-ble-rc)
 //  * LEGO Powered Up / Control+ hubs (e.g. 42140): LEGO Wireless Protocol 3,
-//    driven as a tank: AD0 = left track, AD2 = right track
+//    driven as a tank: left stick = left track, right stick = right track
 #include "gadgets.h"
 #include "storage.h"
 #include <Arduino.h>
@@ -85,8 +85,8 @@ public:
     void send(const Controls& c) override
     {
         uint8_t d[8] = { 0x01, 0, 0, 0, 0, 0, 0, 0 };
-        int8_t thr = digital(c.axis[0]);
-        int8_t str = digital(c.axis[3]);
+        int8_t thr = digital(c.throttle());
+        int8_t str = digital(c.steering());
         d[1] = thr > 0;
         d[2] = thr < 0;
         d[3] = str < 0;    // left
@@ -130,8 +130,8 @@ public:
     }
     void send(const Controls& c) override
     {
-        int8_t thr = digital(c.axis[0]);
-        int8_t str = digital(c.axis[3]);
+        int8_t thr = digital(c.throttle());
+        int8_t str = digital(c.steering());
         const uint8_t* d = IDLE;
         if (c.turbo && thr != 0) {
             if (thr > 0) d = str < 0 ? FWD_T_L : str > 0 ? FWD_T_R : FWD_T;
@@ -182,8 +182,8 @@ public:
     }
     void send(const Controls& c) override
     {
-        int8_t l = toPower(c.axis[0], LEGO_LEFT_DIR);
-        int8_t r = toPower(c.axis[2], LEGO_RIGHT_DIR);
+        int8_t l = toPower(c.leftTrack(), LEGO_LEFT_DIR);
+        int8_t r = toPower(c.rightTrack(), LEGO_RIGHT_DIR);
         uint32_t now = millis();
         bool refresh = now - m_lastSend > 500;
         if (l != m_left || refresh)  { startPower(LEGO_LEFT_PORT, l);  m_left = l; }

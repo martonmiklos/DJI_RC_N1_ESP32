@@ -44,8 +44,8 @@ pio device monitor   # log on UART0 (J2: GPIO43 TX, GPIO44 RX), 115200 baud
   * Normal: BLE gadgets
   * Sport: not used yet (reserved for WiFi). Only the battery bar is shown.
 * **Normal mode:** with no device connected, one LED runs left↔right. When connected, the LEDs show the battery bar.
-  * Shell cars: AD0 = throttle, AD3 = steering, turbo above half forward throttle, CAM = lamp on/off
-  * LEGO hub (42140): tank steering, AD0 = left side (port A), AD2 = right side (port B)
+  * Shell cars: left stick up/down (AD1) = throttle, right stick left/right (AD3) = steering, turbo above half forward throttle, CAM = lamp on/off
+  * LEGO hub (42140): tank steering, left stick up/down (AD1) = left side (port A), right stick up/down (AD2) = right side (port B)
 * **USB:** always enumerates as a HID gamepad with 5 axes and 8 buttons (FN, CAM, SHOOT, LAND, PWR, Cine, Normal, Sport). Axis order (same over BLE): 0 = AD0 inverted, 1 = AD1, 2 = AD3 inverted, 3 = AD2, 4 = zoom. The USB descriptor has 8 axes; 5–7 are unused and stay at 0.
 
 ## Things to check on hardware

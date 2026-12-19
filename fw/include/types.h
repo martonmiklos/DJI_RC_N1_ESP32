@@ -14,6 +14,15 @@ struct Controls {
     uint32_t buttons;           // bit n = ButtonId n, bit 5..7 = mode cine/normal/sport
     bool     lamp;              // toggled with the camera change button
     bool     turbo;             // forward throttle above TURBO_THRESHOLD
+
+    // Car controls. Measured on the board: AD1 is the left stick vertical (up is
+    // negative), AD3 the right stick horizontal (left is positive).
+    float throttle() const { return -axis[1]; }   // + = forward
+    float steering() const { return -axis[3]; }   // + = right
+
+    // Tank controls: both sticks vertical (AD1, AD2), up is negative on both.
+    float leftTrack() const  { return -axis[1]; }  // + = forward
+    float rightTrack() const { return -axis[2]; }  // + = forward
 };
 
 struct AxisCal {

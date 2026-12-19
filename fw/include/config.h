@@ -38,7 +38,7 @@ static const int8_t AXIS_DIR[AXIS_COUNT] = { +1, +1, +1, +1, +1 };
 // ---- BLE gadgets -------------------------------------------------------------
 #define GADGET_SEND_PERIOD_MS   50
 #define SHELL_DIGITAL_THRESHOLD 0.30f     // stick deflection for on/off car commands
-#define TURBO_THRESHOLD         0.5f      // forward throttle (AD0) above this = turbo
+#define TURBO_THRESHOLD         0.5f      // forward throttle (AD1) above this = turbo
 #define LEGO_DEADBAND_PCT       6
 #define LEGO_LEFT_PORT          0         // port A
 #define LEGO_RIGHT_PORT         1         // port B

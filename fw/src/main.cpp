@@ -254,7 +254,7 @@ void loop()
     if (s_mode == RcMode::Sport)  c.buttons |= 1u << 7;
     c.lamp = s_lamp;
     // turbo: upper half of the forward throttle travel
-    c.turbo = c.axis[0] > TURBO_THRESHOLD;
+    c.turbo = c.throttle() > TURBO_THRESHOLD;
 
     // ---- power button: hold to switch off ----
     if (!s_pwrArmed && !btnDown(BTN_PWR)) s_pwrArmed = true;
