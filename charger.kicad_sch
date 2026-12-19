@@ -3446,6 +3446,12 @@
 		(uuid "0594499c-e481-4893-aa72-ce103ec3e76f")
 	)
 	(junction
+		(at 192.278 112.776)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0fe31657-8c89-43bb-9a29-100c7cb99715")
+	)
+	(junction
 		(at 248.92 31.242)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3470,7 +3476,7 @@
 		(uuid "317b9aa5-71eb-4858-a010-806042c8fccf")
 	)
 	(junction
-		(at 202.184 91.186)
+		(at 202.184 70.866)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "335c416b-8148-4480-a482-486448540ac2")
@@ -3571,13 +3577,23 @@
 	)
 	(wire
 		(pts
-			(xy 219.456 119.634) (xy 219.456 117.856)
+			(xy 219.456 125.222) (xy 219.456 117.856)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "025c185c-eadc-4070-94b4-b19c354a0c50")
+	)
+	(wire
+		(pts
+			(xy 192.278 123.952) (xy 192.278 122.936)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02d82672-fda4-4218-bee9-8afc1cc74be6")
 	)
 	(wire
 		(pts
@@ -3618,16 +3634,6 @@
 			(type default)
 		)
 		(uuid "079ff665-252d-47b4-97d7-43363ed28e2f")
-	)
-	(wire
-		(pts
-			(xy 202.184 41.402) (xy 202.184 81.534)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "104b77da-671b-493b-8dfc-de990a4016d7")
 	)
 	(wire
 		(pts
@@ -3791,7 +3797,7 @@
 	)
 	(wire
 		(pts
-			(xy 202.184 91.186) (xy 202.184 81.534)
+			(xy 202.184 41.402) (xy 202.184 92.71)
 		)
 		(stroke
 			(width 0)
@@ -3888,16 +3894,6 @@
 			(type default)
 		)
 		(uuid "674db11d-0985-4fd9-9394-618a0d100fcf")
-	)
-	(wire
-		(pts
-			(xy 202.184 91.186) (xy 202.184 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6e988ec5-0ab1-4aff-b5cd-a4c133de6bad")
 	)
 	(wire
 		(pts
@@ -4031,7 +4027,7 @@
 	)
 	(wire
 		(pts
-			(xy 202.184 91.186) (xy 200.66 91.186)
+			(xy 202.184 70.866) (xy 200.66 70.866)
 		)
 		(stroke
 			(width 0)
@@ -4081,7 +4077,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.118 91.186) (xy 193.04 91.186)
+			(xy 182.118 70.866) (xy 193.04 70.866)
 		)
 		(stroke
 			(width 0)
@@ -4311,6 +4307,16 @@
 	)
 	(wire
 		(pts
+			(xy 192.278 112.776) (xy 192.278 115.316)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3a4d643-048b-4ebe-ad39-19b2e06d9152")
+	)
+	(wire
+		(pts
 			(xy 99.314 31.242) (xy 134.62 31.242)
 		)
 		(stroke
@@ -4371,7 +4377,7 @@
 	)
 	(global_label "KEEP_PWR"
 		(shape input)
-		(at 182.118 91.186 180)
+		(at 182.118 70.866 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4381,7 +4387,7 @@
 		)
 		(uuid "0f022c14-813b-4282-9424-c06d20b34097")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 169.3358 91.186 0)
+			(at 169.3358 70.866 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4968,7 +4974,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 219.456 119.634 0)
+		(at 219.456 125.222 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4979,7 +4985,7 @@
 		(fields_autoplaced yes)
 		(uuid "17d856ae-5dd5-469b-b592-a8399208ea2e")
 		(property "Reference" "#PWR051"
-			(at 219.456 125.984 0)
+			(at 219.456 131.572 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4990,7 +4996,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 219.456 124.714 0)
+			(at 219.456 130.302 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5000,7 +5006,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 219.456 119.634 0)
+			(at 219.456 125.222 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5011,7 +5017,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 219.456 119.634 0)
+			(at 219.456 125.222 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5022,7 +5028,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 219.456 119.634 0)
+			(at 219.456 125.222 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5356,6 +5362,84 @@
 			(project "DJI_RC_N1_ESP32"
 				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461/6ed98995-28e6-46a6-b764-a55ecfd60cb8"
 					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 192.278 123.952 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3d8a8ee8-8fa4-4186-aae6-c7fb932d8830")
+		(property "Reference" "#PWR052"
+			(at 192.278 130.302 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 192.278 129.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 192.278 123.952 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 192.278 123.952 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 192.278 123.952 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d1d7e39d-bb81-4a0d-ae88-696305f925cc")
+		)
+		(instances
+			(project "DJI_RC_N1_ESP32"
+				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461/6ed98995-28e6-46a6-b764-a55ecfd60cb8"
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -7237,6 +7321,88 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 192.278 119.126 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c2de62af-bccc-425a-88cf-08fcf2a0d359")
+		(property "Reference" "R26"
+			(at 194.31 117.8559 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100K"
+			(at 194.31 120.3959 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 194.056 119.126 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 192.278 119.126 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 192.278 119.126 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b4edaa06-1af8-407c-8058-b5a34275ff9b")
+		)
+		(pin "1"
+			(uuid "5e6dec3c-0cff-4a65-85bf-4249535b9ba0")
+		)
+		(instances
+			(project "DJI_RC_N1_ESP32"
+				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461/6ed98995-28e6-46a6-b764-a55ecfd60cb8"
+					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 202.438 36.322 90)
 		(unit 1)
 		(body_style 1)
@@ -7681,7 +7847,7 @@
 	)
 	(symbol
 		(lib_id "Diode:LL4148")
-		(at 196.85 91.186 180)
+		(at 196.85 70.866 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7692,7 +7858,7 @@
 		(fields_autoplaced yes)
 		(uuid "faf9e193-ca9e-4b0e-afd5-5a1c781871d6")
 		(property "Reference" "D5"
-			(at 196.85 85.344 0)
+			(at 196.85 65.024 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7702,7 +7868,7 @@
 			)
 		)
 		(property "Value" "LL4148"
-			(at 196.85 87.884 0)
+			(at 196.85 67.564 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7712,7 +7878,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_MiniMELF"
-			(at 196.85 86.741 0)
+			(at 196.85 66.421 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7723,7 +7889,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.vishay.com/docs/85557/ll4148.pdf"
-			(at 196.85 91.186 0)
+			(at 196.85 70.866 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7734,7 +7900,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, MiniMELF"
-			(at 196.85 91.186 0)
+			(at 196.85 70.866 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7745,7 +7911,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 196.85 91.186 0)
+			(at 196.85 70.866 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7756,7 +7922,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 196.85 91.186 0)
+			(at 196.85 70.866 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

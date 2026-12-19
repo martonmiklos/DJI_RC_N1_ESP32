@@ -4979,7 +4979,7 @@
 		(fields_autoplaced yes)
 		(uuid "08832675-cdc9-4c55-b335-38bb9d871fb7")
 		(property "Reference" "R4"
-			(at 186.944 126.9999 0)
+			(at 186.69 126.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4989,8 +4989,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TBD"
-			(at 186.944 129.5399 0)
+		(property "Value" "330"
+			(at 186.69 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5117,6 +5117,17 @@
 		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 158.75 135.255 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LL-S192UGC-1B"
+			(at 158.75 135.255 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6143,7 +6154,7 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=K 2=A"
+		(property "Sim.Pins" "LL-S192UGC-1B"
 			(at 184.15 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -6572,6 +6583,17 @@
 				)
 			)
 		)
+		(property "MPN" "LL-S192UGC-1B"
+			(at 196.215 136.525 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "16920d6b-ae1e-4cd0-a353-db73d013bfb6")
 		)
@@ -6678,7 +6700,7 @@
 		(fields_autoplaced yes)
 		(uuid "7cdff324-6211-47bd-8ada-ed142ade5562")
 		(property "Reference" "R5"
-			(at 199.009 127.6349 0)
+			(at 198.12 127.6349 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6688,8 +6710,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TBD"
-			(at 199.009 130.1749 0)
+		(property "Value" "330"
+			(at 198.12 130.1749 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7076,7 +7098,7 @@
 		(fields_autoplaced yes)
 		(uuid "8e381b63-b64f-4f15-89b7-db4f01e7fbab")
 		(property "Reference" "R2"
-			(at 161.544 126.3649 0)
+			(at 161.29 126.3649 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7086,8 +7108,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TBD"
-			(at 161.544 128.9049 0)
+		(property "Value" "330"
+			(at 161.29 128.9049 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7671,7 +7693,7 @@
 		(fields_autoplaced yes)
 		(uuid "b872eddd-2af1-478f-a77d-a021d6adc919")
 		(property "Reference" "R3"
-			(at 173.609 126.9999 0)
+			(at 172.72 126.9999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7681,8 +7703,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TBD"
-			(at 173.609 129.5399 0)
+		(property "Value" "330"
+			(at 172.72 129.5399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8128,6 +8150,17 @@
 		)
 		(property "Sim.Pins" "1=K 2=A"
 			(at 170.815 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LL-S192UGC-1B"
+			(at 170.815 135.89 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
