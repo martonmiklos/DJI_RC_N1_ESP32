@@ -12,6 +12,17 @@
 #define VBAT_PERIOD_MS          500
 #define VBAT_SETTLE_MS          50        // divider on -> ADC read (51k * 100nF, ~10 tau)
 
+// ---- Idle auto power off ---------------------------------------------------
+// No stick / button / mode switch activity for IDLE_TIMEOUT_MS: one warning beep
+// every IDLE_WARN1_PERIOD_MS IDLE_WARN1_COUNT times, then every IDLE_WARN2_PERIOD_MS
+// IDLE_WARN2_COUNT times, then power off. Any activity cancels it.
+#define IDLE_TIMEOUT_MS         (5UL * 60 * 1000)
+#define IDLE_WARN1_PERIOD_MS    30000
+#define IDLE_WARN1_COUNT        5
+#define IDLE_WARN2_PERIOD_MS    10000
+#define IDLE_WARN2_COUNT        5
+#define IDLE_AXIS_THRESHOLD     0.10f     // calibrated stick travel that counts as activity
+
 // ---- Battery (1S Li-ion) -----------------------------------------------------
 #define VBAT_LVC_MV             3000      // cut-off voltage
 #define VBAT_LVC_SAMPLES        3         // consecutive low samples before shutdown

@@ -38,6 +38,7 @@ uint8_t ledsBar(uint8_t n)        { return n >= 4 ? 0x0F : (uint8_t)((1u << n) -
 #define NOTE_D6 1175
 #define NOTE_E6 1319
 #define NOTE_G6 1568
+#define NOTE_A6 1760
 #define NOTE_C7 2093
 
 const Note MELODY_POWER_ON[]   = { {NOTE_C5,120}, {NOTE_E5,120}, {NOTE_G5,120}, {NOTE_C6,250}, {0,0} };
@@ -50,6 +51,7 @@ const Note MELODY_BIND_OK[]    = { {NOTE_C6,80}, {NOTE_E6,80}, {NOTE_G6,80}, {0,
 const Note MELODY_CONNECT[]    = { {NOTE_E6,80}, {NOTE_G6,120}, {0,0} };
 const Note MELODY_DISCONNECT[] = { {NOTE_G6,80}, {NOTE_E6,120}, {0,0} };
 const Note MELODY_BEEP[]       = { {NOTE_C6,60}, {0,0} };
+const Note MELODY_IDLE_WARN[]  = { {NOTE_A6,150}, {0,0} };
 
 static const uint8_t BUZZER_CH = 0;
 static const Note*   s_melody = nullptr;

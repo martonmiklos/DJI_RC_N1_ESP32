@@ -7,6 +7,7 @@
 //  * gadget binding (hold FN for BIND_HOLD_MS in Normal mode)
 //  * mode switch: Cine = BLE HID gamepad, Normal = BLE gadgets, Sport = reserved (WiFi)
 //  * USB HID gamepad, always active
+//  * idle auto power off with warning beeps (see IDLE_* in config.h)
 #include <Arduino.h>
 #include "pins.h"
 #include "hw.h"
@@ -53,6 +54,10 @@ static uint8_t  s_vbatPct = 100;
 static uint8_t  s_lvcCount = 0;
 static uint32_t s_lastVbat = 0;
 static bool     s_vbatMeasuring = false;  // divider switched on, waiting to settle
+
+static uint32_t s_lastActivity = 0;
+static uint8_t  s_idleBeeps = 0;          // idle warning beeps given so far
+static float    s_idleAxisRef[AXIS_COUNT];
 
 // ---------------------------------------------------------------------------
 static uint8_t vbatToPct(uint32_t mv)
@@ -146,6 +151,45 @@ static void batteryTask(uint32_t now)
     }
 }
 
+// Idle time of the n-th warning beep, n == WARN1 + WARN2 is the power off.
+static uint32_t idleWarnAt(uint8_t n)
+{
+    if (n < IDLE_WARN1_COUNT) return IDLE_TIMEOUT_MS + (uint32_t)n * IDLE_WARN1_PERIOD_MS;
+    return IDLE_TIMEOUT_MS + (uint32_t)(IDLE_WARN1_COUNT - 1) * IDLE_WARN1_PERIOD_MS
+           + (uint32_t)(n - IDLE_WARN1_COUNT + 1) * IDLE_WARN2_PERIOD_MS;
+}
+
+static void idleActivity(uint32_t now)
+{
+    if (s_idleBeeps) DBG.println("Idle power off cancelled");
+    s_lastActivity = now;
+    s_idleBeeps = 0;
+}
+
+static void idleTask(uint32_t now, const Controls& c, bool modeChanged)
+{
+    bool active = modeChanged || (c.buttons & ((1u << BTN_COUNT) - 1));
+    for (int i = 0; i < AXIS_COUNT; i++) {
+        if (fabsf(c.axis[i] - s_idleAxisRef[i]) > IDLE_AXIS_THRESHOLD) {
+            s_idleAxisRef[i] = c.axis[i];
+            active = true;
+        }
+    }
+    if (active) {
+        idleActivity(now);
+        return;
+    }
+    uint32_t idle = now - s_lastActivity;
+    if (idle < idleWarnAt(s_idleBeeps)) return;
+    if (s_idleBeeps >= IDLE_WARN1_COUNT + IDLE_WARN2_COUNT) {
+        DBG.println("Idle power off");
+        shutdown(true);
+    }
+    s_idleBeeps++;
+    DBG.printf("Idle %lu s, warning beep %u\n", (unsigned long)(idle / 1000), s_idleBeeps);
+    melodyStart(MELODY_IDLE_WARN);
+}
+
 static void powerOnSequence()
 {
     DBG.println("Power on sequence");
@@ -225,6 +269,8 @@ void setup()
 
     if (!warm && btnDown(BTN_CAM)) enterCalibration();
     s_pwrArmed = false;
+    for (int i = 0; i < AXIS_COUNT; i++) s_idleAxisRef[i] = stickValue(i);
+    idleActivity(millis());
 }
 
 void loop()
@@ -236,7 +282,8 @@ void loop()
     batteryTask(now);
 
     RcMode m = modeRead();
-    if (m != s_mode) {
+    bool modeChanged = m != s_mode;
+    if (modeChanged) {
         DBG.printf("Mode: %s\n", modeName(m));
         s_mode = m;
         melodyStart(MELODY_BEEP);
@@ -255,6 +302,8 @@ void loop()
     c.lamp = s_lamp;
     // turbo: upper half of the forward throttle travel
     c.turbo = c.throttle() > TURBO_THRESHOLD;
+
+    idleTask(now, c, modeChanged);
 
     // ---- power button: hold to switch off ----
     if (!s_pwrArmed && !btnDown(BTN_PWR)) s_pwrArmed = true;

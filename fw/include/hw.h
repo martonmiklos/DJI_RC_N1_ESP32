@@ -18,6 +18,7 @@ extern const Note MELODY_BIND_OK[];
 extern const Note MELODY_CONNECT[];
 extern const Note MELODY_DISCONNECT[];
 extern const Note MELODY_BEEP[];
+extern const Note MELODY_IDLE_WARN[];
 
 void buzzerInit();
 void melodyStart(const Note* melody);     // non-blocking, call melodyUpdate()
