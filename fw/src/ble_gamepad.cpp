@@ -85,8 +85,11 @@ void bleGamepadStart()
     NimBLEAdvertising* adv = NimBLEDevice::getAdvertising();
     adv->setAppearance(0x03C4);   // HID gamepad
     adv->addServiceUUID(s_hid->getHidService()->getUUID());
-    adv->setName(FW_DEVICE_NAME " Gamepad");
+    // Must precede setName(): the name only fits in the scan response, the
+    // advertising packet has no room left for it and it would be dropped.
     adv->enableScanResponse(true);
+    if (!adv->setName(FW_DEVICE_NAME " Gamepad"))
+        DBG.println("BLE gamepad: name does not fit in the advertisement");
     adv->start();
     memset(&s_last, 0, sizeof(s_last));
     s_lastBattery = 0xFF;
