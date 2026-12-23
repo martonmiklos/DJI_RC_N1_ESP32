@@ -5,1166 +5,12 @@
 	(uuid "3e40f4ef-a1c4-4611-8916-4daf21f32461")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector_Generic:Conn_01x02"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x02"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x02_1_1"
-				(rectangle
-					(start -1.27 1.27)
-					(end 1.27 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector_Generic:Conn_01x03"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x03"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x03_1_1"
-				(rectangle
-					(start -1.27 3.81)
-					(end 1.27 -3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector_Generic:Conn_01x05"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x05"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x05_1_1"
-				(rectangle
-					(start -1.27 6.35)
-					(end 1.27 -6.35)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 5.207)
-					(end 0 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 5.08 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector_Generic:Conn_02x08_Odd_Even"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 1.27 10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_02x08_Odd_Even"
-				(at 1.27 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, double row, 02x08, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_2x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_02x08_Odd_Even_1_1"
-				(rectangle
-					(start -1.27 8.89)
-					(end 3.81 -11.43)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(rectangle
-					(start -1.27 7.747)
-					(end 0 7.493)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 5.207)
-					(end 0 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 2.667)
-					(end 0 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -2.413)
-					(end 0 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -4.953)
-					(end 0 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -7.493)
-					(end 0 -7.747)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -1.27 -10.033)
-					(end 0 -10.287)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 7.747)
-					(end 2.54 7.493)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 5.207)
-					(end 2.54 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 2.667)
-					(end 2.54 2.413)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 0.127)
-					(end 2.54 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -2.413)
-					(end 2.54 -2.667)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -4.953)
-					(end 2.54 -5.207)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -7.493)
-					(end 2.54 -7.747)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 3.81 -10.033)
-					(end 2.54 -10.287)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 7.62 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 7.62 180)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 5.08 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 5.08 180)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 2.54 180)
-					(length 3.81)
-					(name "Pin_6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 0 180)
-					(length 3.81)
-					(name "Pin_8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -2.54 180)
-					(length 3.81)
-					(name "Pin_10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -5.08 180)
-					(length 3.81)
-					(name "Pin_12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -7.62 0)
-					(length 3.81)
-					(name "Pin_13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -7.62 180)
-					(length 3.81)
-					(name "Pin_14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "14"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -10.16 0)
-					(length 3.81)
-					(name "Pin_15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "15"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -10.16 180)
-					(length 3.81)
-					(name "Pin_16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "16"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Device:LED"
+		(symbol "Device:Battery_Cell"
 			(pin_numbers
 				(hide yes)
 			)
 			(pin_names
-				(offset 1.016)
+				(offset 0)
 				(hide yes)
 			)
 			(exclude_from_sim no)
@@ -1172,28 +18,30 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
+			(property "Reference" "BT"
+				(at 2.54 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Value" "LED"
-				(at 0 -2.54 0)
+			(property "Value" "Battery_Cell"
+				(at 2.54 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
 			(property "Footprint" ""
-				(at 0 0 0)
+				(at 0 1.524 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1204,6 +52,17 @@
 				)
 			)
 			(property "Datasheet" ""
+				(at 0 1.524 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Single-cell battery"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1214,7 +73,7 @@
 					)
 				)
 			)
-			(property "Description" "Light emitting diode"
+			(property "Sim.Device" "V"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1225,7 +84,7 @@
 					)
 				)
 			)
-			(property "Sim.Pins" "1=K 2=A"
+			(property "Sim.Type" "DC"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1236,7 +95,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "LED diode"
+			(property "Sim.Pins" "1=+ 2=-"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1247,7 +106,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+			(property "ki_keywords" "battery cell"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1258,10 +117,32 @@
 					)
 				)
 			)
-			(symbol "LED_0_1"
+			(symbol "Battery_Cell_0_1"
+				(rectangle
+					(start -2.286 1.778)
+					(end 2.286 1.524)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -1.524 1.016)
+					(end 1.524 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
 				(polyline
 					(pts
-						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+						(xy 0 1.778) (xy 0 2.54)
 					)
 					(stroke
 						(width 0)
@@ -1273,7 +154,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+						(xy 0 0.762) (xy 0 0)
 					)
 					(stroke
 						(width 0)
@@ -1285,19 +166,7 @@
 				)
 				(polyline
 					(pts
-						(xy -1.27 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27)
+						(xy 0.762 3.048) (xy 1.778 3.048)
 					)
 					(stroke
 						(width 0.254)
@@ -1309,7 +178,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+						(xy 1.27 3.556) (xy 1.27 2.54)
 					)
 					(stroke
 						(width 0.254)
@@ -1320,11 +189,11 @@
 					)
 				)
 			)
-			(symbol "LED_1_1"
+			(symbol "Battery_Cell_1_1"
 				(pin passive line
-					(at -3.81 0 0)
+					(at 0 5.08 270)
 					(length 2.54)
-					(name "K"
+					(name "+"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1340,9 +209,9 @@
 					)
 				)
 				(pin passive line
-					(at 3.81 0 180)
+					(at 0 -2.54 90)
 					(length 2.54)
-					(name "A"
+					(name "-"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1500,9 +369,11 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:Speaker"
+		(symbol "Diode:LL4148"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
-				(offset 0)
 				(hide yes)
 			)
 			(exclude_from_sim no)
@@ -1510,41 +381,28 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "LS"
-				(at 1.27 5.715 0)
+			(property "Reference" "D"
+				(at 0 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
 				)
 			)
-			(property "Value" "Speaker"
-				(at 1.27 3.81 0)
+			(property "Value" "LL4148"
+				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
 				)
 			)
-			(property "Footprint" ""
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at -0.254 -1.27 0)
+			(property "Footprint" "Diode_SMD:D_MiniMELF"
+				(at 0 -4.445 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1554,7 +412,7 @@
 					)
 				)
 			)
-			(property "Description" "Speaker"
+			(property "Datasheet" "http://www.vishay.com/docs/85557/ll4148.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1565,7 +423,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "speaker sound"
+			(property "Description" "100V 0.15A standard switching diode, MiniMELF"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1576,10 +434,55 @@
 					)
 				)
 			)
-			(symbol "Speaker_0_0"
-				(rectangle
-					(start -2.54 1.27)
-					(end 1.016 -3.81)
+			(property "Sim.Device" "D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "D*MiniMELF*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LL4148_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -1590,7 +493,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.016 1.27) (xy 3.556 3.81) (xy 3.556 -6.35) (xy 1.016 -3.81)
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
 					)
 					(stroke
 						(width 0.254)
@@ -1600,12 +503,24 @@
 						(type none)
 					)
 				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 			)
-			(symbol "Speaker_1_1"
-				(pin input line
-					(at -5.08 0 0)
+			(symbol "LL4148_1_1"
+				(pin passive line
+					(at -3.81 0 0)
 					(length 2.54)
-					(name "1"
+					(name "K"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1620,10 +535,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -5.08 -2.54 0)
+				(pin passive line
+					(at 3.81 0 180)
 					(length 2.54)
-					(name "2"
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1641,17 +556,20 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Mechanical:MountingHole"
+		(symbol "Diode:PMEG10010ELR"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
-				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
-			(in_bom no)
+			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "H"
-				(at 0 5.08 0)
+			(property "Reference" "D"
+				(at 0 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1660,8 +578,8 @@
 					)
 				)
 			)
-			(property "Value" "MountingHole"
-				(at 0 3.175 0)
+			(property "Value" "PMEG10010ELR"
+				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1670,7 +588,18 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Diode_SMD:Nexperia_CFP3_SOD-123W"
+				(at 0 -4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG10010ELR.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1681,7 +610,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Description" "100V, 1A low leakage current MEGA Schottky barrier rectifier, SOD-123W"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1692,7 +621,7 @@
 					)
 				)
 			)
-			(property "Description" "Mounting Hole without connection"
+			(property "ki_keywords" "ir diode"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1703,7 +632,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "mounting hole"
+			(property "ki_fp_filters" "Nexperia*CFP3*SOD?123W*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1714,27 +643,79 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "MountingHole*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
+			(symbol "PMEG10010ELR_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
 					)
-				)
-			)
-			(symbol "MountingHole_0_1"
-				(circle
-					(center 0 0)
-					(radius 1.27)
 					(stroke
-						(width 1.27)
+						(width 0.2032)
 						(type default)
 					)
 					(fill
 						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "PMEG10010ELR_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
 				)
 			)
@@ -2334,605 +1315,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "libs:JS203011CQN"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "S"
-				(at -7.62 5.842 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "JS203011CQN"
-				(at -7.62 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "JS203011CQN:SW_JS203011CQN"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Slide Switch DP3T Through Hole"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MF" "C&K"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MAXIMUM_PACKAGE_HEIGHT" "5.5mm"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "CREATOR" "ASHISH"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Price" "None"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Package" "None"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Check_prices" "https://www.snapeda.com/parts/JS203011CQN/C%2526K/view-part/?ref=eda"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "STANDARD" "Manufacturer Recommendations"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "PARTREV" "VL"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "VERIFIER" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "SnapEDA_Link" "https://www.snapeda.com/parts/JS203011CQN/C%2526K/view-part/?ref=snap"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MP" "JS203011CQN"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Availability" "In Stock"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MANUFACTURER" "C&K"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(symbol "JS203011CQN_0_0"
-				(polyline
-					(pts
-						(xy -7.62 2.54) (xy -3.81 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 0) (xy -3.81 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 -2.54) (xy -3.81 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -7.62 -5.08) (xy -3.81 -5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start -7.62 -7.62)
-					(end 7.62 5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 3.175) (xy -3.81 1.905) (xy -2.54 2.54) (xy -3.81 3.175)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 0.635) (xy -3.81 -0.635) (xy -2.54 0) (xy -3.81 0.635)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 -1.905) (xy -3.81 -3.175) (xy -2.54 -2.54) (xy -3.81 -1.905)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 -4.445) (xy -3.81 -5.715) (xy -2.54 -5.08) (xy -3.81 -4.445)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 1.905) (xy -2.54 3.175) (xy -1.27 3.175) (xy -1.27 -3.175) (xy -2.54 -3.175) (xy -2.54 -1.905)
-						(xy -1.905 -1.905) (xy -1.905 1.905) (xy -2.54 1.905)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -1.905) (xy 2.54 -3.175) (xy 1.27 -3.175) (xy 1.27 3.175) (xy 2.54 3.175) (xy 2.54 1.905)
-						(xy 1.905 1.905) (xy 1.905 -1.905) (xy 2.54 -1.905)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 1.905) (xy 3.81 3.175) (xy 2.54 2.54) (xy 3.81 1.905)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 -0.635) (xy 3.81 0.635) (xy 2.54 0) (xy 3.81 -0.635)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 -3.175) (xy 3.81 -1.905) (xy 2.54 -2.54) (xy 3.81 -3.175)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 -5.715) (xy 3.81 -4.445) (xy 2.54 -5.08) (xy 3.81 -5.715)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 2.54) (xy 3.81 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 0) (xy 3.81 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -2.54) (xy 3.81 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 -5.08) (xy 3.81 -5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -12.7 2.54 0)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -12.7 0 0)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -12.7 -2.54 0)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -12.7 -5.08 0)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 2.54 180)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 0 180)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 -2.54 180)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 12.7 -5.08 180)
-					(length 5.08)
-					(name ""
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+3.3V"
 			(power global)
 			(pin_numbers
@@ -3188,1755 +1570,589 @@
 			(embedded_fonts no)
 		)
 	)
+	(arc
+		(start 53.3411 32.7545)
+		(mid 55.9441 33.8273)
+		(end 57.0325 36.4237)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "43518a4d-e3fb-4826-a5f0-be053c092e7f")
+	)
+	(arc
+		(start 36.8196 40.1197)
+		(mid 34.0451 39.0505)
+		(end 32.8855 36.3125)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "492df665-65be-4de1-8a17-58ec758a16f7")
+	)
+	(rectangle
+		(start 35.8036 35.5477)
+		(end 53.5836 37.3257)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b51b6d95-0ab7-46d2-971e-914a3e39b51a")
+	)
+	(arc
+		(start 32.8714 36.4166)
+		(mid 33.9598 33.8202)
+		(end 36.5628 32.7474)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e6ed6769-df12-4716-8d19-17d00b554db6")
+	)
+	(arc
+		(start 57.0184 36.3196)
+		(mid 55.8588 39.0576)
+		(end 53.0843 40.1268)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f4775f0d-c873-4fb7-aa5e-76aa191308ad")
+	)
+	(text "2x18650 \nfactory\nli-ion cell"
+		(exclude_from_sim no)
+		(at 129.286 54.864 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "160c4b3c-a170-4238-9eb1-538944984fbc")
+	)
+	(text "Replacement PCB for DJI RC-N1 (RC231)\nBuilt around ESP32-S3-WROOM-1U\nmartonmiklosqdev@gmail.com"
+		(exclude_from_sim no)
+		(at 178.562 174.752 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 194 0 0 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "7493f65e-2e0e-444c-8392-171c18d0da05")
+	)
+	(text "Switchable\nVBAT\nMeasurement"
+		(exclude_from_sim no)
+		(at 140.462 120.142 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "fac1097e-342a-4e7e-b95c-049f2066b34e")
+	)
 	(junction
-		(at 213.36 93.472)
+		(at 132.588 30.988)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "01f9b39a-7101-4ce0-b0c9-5d31232fbe3c")
+		(uuid "00448b9d-2afb-4a5b-8cdb-021d34c94649")
 	)
 	(junction
-		(at 182.88 35.56)
+		(at 124.714 30.988)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1deba27d-a660-4138-b792-0b6ac93f13e9")
+		(uuid "18162be2-29e6-45c5-b10e-87a413379f94")
 	)
 	(junction
-		(at 213.36 90.932)
+		(at 150.368 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "27224f8f-fe3a-4bdd-bae8-b32aa9516417")
+		(uuid "3f7cfdc9-7476-4497-b930-9052c84a9307")
 	)
 	(junction
-		(at 191.262 80.772)
+		(at 189.484 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2f206f86-a908-418d-aec3-feeecd1df75e")
+		(uuid "48682966-f17d-4017-a2fd-d4099c22c190")
 	)
 	(junction
-		(at 108.966 132.842)
+		(at 169.926 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "362685bb-40ea-4110-a2dc-755ae64457de")
+		(uuid "51b420ff-dc89-411d-9e17-eccc34781e4e")
 	)
 	(junction
-		(at 90.17 35.56)
+		(at 179.578 87.122)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "37941090-fd82-43b7-8906-f5cff192f618")
+		(uuid "5ddc0c7e-57a8-4522-beea-8f9a7baeb25c")
 	)
 	(junction
-		(at 191.262 96.012)
+		(at 179.578 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "554c51b8-0042-41fa-b262-f54f0df643ef")
+		(uuid "b363e002-34cf-4111-8958-d2137de51306")
 	)
 	(junction
-		(at 102.87 35.56)
+		(at 150.368 30.988)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "61f363b5-732d-4858-90c7-043962c4a482")
+		(uuid "c333db51-4b33-421b-b338-1ed70b86359a")
 	)
 	(junction
-		(at 213.36 80.772)
+		(at 140.462 30.988)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9a60952a-4a78-4e97-acff-ff4451ec37fc")
+		(uuid "db75a50e-09c9-4576-912d-282605faa0de")
 	)
-	(junction
-		(at 191.262 93.472)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d64ff09c-658e-406e-b25a-5c4745036d48")
-	)
-	(junction
-		(at 213.36 96.012)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dfe16f93-9b43-486a-b5b1-bf17660bc66b")
-	)
-	(junction
-		(at 198.12 35.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e6175a00-f445-4bdc-a98d-a41e386537f0")
-	)
-	(no_connect
-		(at 103.886 173.482)
-		(uuid "1deab6a2-7829-4afe-b14d-a0894daae3af")
-	)
-	(no_connect
-		(at 103.886 170.942)
-		(uuid "232507bb-ebc5-4ec4-a937-5a0d6cff231f")
-	)
-	(no_connect
-		(at 103.886 165.862)
-		(uuid "5fafdda0-8589-43fd-b597-14e395f68190")
-	)
-	(no_connect
-		(at 103.886 168.402)
-		(uuid "a086a25e-1f92-4c5f-89a6-c1fc9a4be5cc")
-	)
-	(no_connect
-		(at 196.342 88.392)
-		(uuid "ecf8058b-6fc8-4695-9efd-2016a017bfd9")
-	)
-	(wire
-		(pts
-			(xy 191.262 93.472) (xy 196.342 93.472)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0bf0c248-a348-400f-97a3-c45a000d5ae1")
-	)
-	(wire
-		(pts
-			(xy 213.36 96.012) (xy 213.36 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0c36c39c-b4cd-4f07-8cf2-1273b6bd9f94")
-	)
-	(wire
-		(pts
-			(xy 186.182 80.772) (xy 186.182 97.282)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0db424dd-ff99-44ca-a0bb-09425df497be")
-	)
-	(wire
-		(pts
-			(xy 213.36 80.772) (xy 213.36 83.312)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10f80baf-b69d-4479-a911-79f9ac377db9")
-	)
-	(wire
-		(pts
-			(xy 196.342 78.232) (xy 191.262 78.232)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "118c0e31-60f8-4746-9b48-208e8b759d59")
-	)
-	(wire
-		(pts
-			(xy 182.88 35.56) (xy 184.15 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "11f97009-4e4d-42e9-86a4-e40c6f0c7280")
-	)
-	(wire
-		(pts
-			(xy 84.582 109.22) (xy 96.012 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "170e0830-917e-4c15-9217-eee18e57494b")
-	)
-	(wire
-		(pts
-			(xy 59.182 56.642) (xy 59.182 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1746d694-2f7d-4833-b357-8cc3b759cec0")
-	)
-	(wire
-		(pts
-			(xy 196.342 90.932) (xy 191.262 90.932)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1cc5b1ed-3a2d-467a-9ec1-28f8ec7b2023")
-	)
-	(wire
-		(pts
-			(xy 133.096 168.402) (xy 129.286 168.402)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1cf7d240-f1d0-411e-8d85-e1efaafe98e7")
-	)
-	(wire
-		(pts
-			(xy 158.75 139.192) (xy 158.75 145.542)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1d660cb9-ba75-4108-8fac-4b87a0f15466")
-	)
-	(wire
-		(pts
-			(xy 191.262 93.472) (xy 191.262 96.012)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "236dece6-7bbe-4fe6-b094-ccb89c45bbd4")
-	)
-	(wire
-		(pts
-			(xy 235.712 52.832) (xy 222.25 52.832)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23c27696-02b9-4bf0-a007-7335f2b82a29")
-	)
-	(wire
-		(pts
-			(xy 191.262 99.06) (xy 213.36 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2405ae22-d37e-4a71-949f-af4352509397")
-	)
-	(wire
-		(pts
-			(xy 41.148 147.574) (xy 41.148 150.114)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24084d12-f982-467c-9d40-7b6e54881654")
-	)
-	(wire
-		(pts
-			(xy 105.156 132.842) (xy 108.966 132.842)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "25ce4850-ef38-46dc-b87f-91c23bb97b93")
-	)
-	(wire
-		(pts
-			(xy 131.318 170.942) (xy 131.318 176.784)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26d50040-37f6-421c-841e-794ff18a2152")
-	)
-	(wire
-		(pts
-			(xy 209.042 90.932) (xy 213.36 90.932)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2b0bebd3-3c70-477b-ab93-30bc25ab47db")
-	)
-	(wire
-		(pts
-			(xy 235.712 47.752) (xy 222.25 47.752)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2df1af13-c50d-4017-a54c-dfa45e67d40a")
-	)
-	(wire
-		(pts
-			(xy 108.966 132.842) (xy 111.76 132.842)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31683435-fd90-4743-b6c5-e65961f0b5e0")
-	)
-	(wire
-		(pts
-			(xy 123.952 72.39) (xy 127 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "32aa028d-485c-4acd-92e8-019c637af73f")
-	)
-	(wire
-		(pts
-			(xy 191.262 78.232) (xy 191.262 80.772)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3a63a8c7-4ed0-4140-9f85-8bacceacd0cb")
-	)
-	(wire
-		(pts
-			(xy 209.042 78.232) (xy 213.36 78.232)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b7f545d-a36e-43da-b581-743e56ce8a08")
-	)
-	(wire
-		(pts
-			(xy 54.102 56.642) (xy 59.182 56.642)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d2256f1-9481-4fbc-82ff-7703166b8488")
-	)
-	(wire
-		(pts
-			(xy 119.38 121.92) (xy 119.38 120.142)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e804244-9f63-4af6-b32a-25b1e10fb7e1")
-	)
-	(wire
-		(pts
-			(xy 215.9 90.932) (xy 215.9 75.692)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3eb1c9b2-87a5-4b59-a108-1203cc8cb951")
-	)
-	(wire
-		(pts
-			(xy 65.532 54.102) (xy 65.532 68.072)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4198bee2-d4e6-482c-89bf-0d8044171a4f")
-	)
-	(wire
-		(pts
-			(xy 191.262 96.012) (xy 191.262 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44680125-91bf-4a80-8be8-390b42c49a9f")
-	)
-	(wire
-		(pts
-			(xy 239.522 146.05) (xy 236.982 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4bf824b0-3e15-479d-af1e-7f7a7cf23d5b")
-	)
-	(wire
-		(pts
-			(xy 123.952 61.976) (xy 140.97 61.976)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4cc609fc-c6ea-4766-b5ad-33dc46e25168")
-	)
-	(wire
-		(pts
-			(xy 54.102 59.182) (xy 67.31 59.182)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d407c33-b14f-4275-b09e-b94cc2bbde03")
-	)
-	(wire
-		(pts
-			(xy 90.17 35.56) (xy 91.44 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "503c4304-a276-43db-986b-07a02f411ee7")
-	)
-	(wire
-		(pts
-			(xy 108.966 132.842) (xy 108.966 135.636)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5104a1cb-a19e-4a7a-b04a-f6b6de4b0040")
-	)
-	(wire
-		(pts
-			(xy 231.14 55.372) (xy 231.14 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "514cd6c9-c5bf-45dc-acad-d9049485035a")
-	)
-	(wire
-		(pts
-			(xy 209.042 85.852) (xy 220.472 85.852)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52bb6a8e-20d7-474f-ae58-7bec0caae231")
-	)
-	(wire
-		(pts
-			(xy 119.38 137.922) (xy 119.38 145.288)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63c89dd2-75ce-4486-8b5b-f53167f08114")
-	)
-	(wire
-		(pts
-			(xy 233.172 148.59) (xy 239.522 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "63ce5dbb-b197-4a9e-b506-608a611ea8e2")
-	)
-	(wire
-		(pts
-			(xy 191.262 80.772) (xy 191.262 83.312)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "643d1e72-8c73-4095-89f5-8273b0d1a657")
-	)
-	(wire
-		(pts
-			(xy 198.12 30.48) (xy 198.12 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "643eb5a7-a82c-45c4-a5e6-96a93857176b")
-	)
-	(wire
-		(pts
-			(xy 217.932 97.282) (xy 217.932 80.772)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "671c6df6-4e20-43ef-b4d1-676285afa1bb")
-	)
-	(wire
-		(pts
-			(xy 87.122 106.68) (xy 87.122 101.092)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69c2e695-086f-4b11-997c-146e05e977ec")
-	)
-	(wire
-		(pts
-			(xy 252.73 104.14) (xy 259.08 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b731cc9-fc4b-4f00-951f-c74526d3ff91")
-	)
-	(wire
-		(pts
-			(xy 257.302 106.68) (xy 257.302 108.712)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f7635f1-f517-4e80-af6a-04647243ffb0")
-	)
-	(wire
-		(pts
-			(xy 259.08 106.68) (xy 257.302 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70ffc0c5-0cac-4bbb-8af8-8a57e7ce3dbc")
-	)
-	(wire
-		(pts
-			(xy 213.36 80.772) (xy 217.932 80.772)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "72925a29-8185-4807-81b9-34520141e166")
-	)
-	(wire
-		(pts
-			(xy 84.582 106.68) (xy 87.122 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "740e96a2-4940-4aa7-a4f9-f04e4c7e2d14")
-	)
-	(wire
-		(pts
-			(xy 88.9 104.14) (xy 88.9 111.252)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "75d76be0-4d88-47ba-b582-a031c1ef2536")
-	)
-	(wire
-		(pts
-			(xy 54.102 64.262) (xy 67.31 64.262)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "78502269-4c25-443b-b96f-ded1b509fbba")
-	)
-	(wire
-		(pts
-			(xy 236.982 146.05) (xy 236.982 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7dd1fcf7-df1e-42d0-a303-2a6c2256ffc2")
-	)
-	(wire
-		(pts
-			(xy 191.262 80.772) (xy 196.342 80.772)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88882cac-a9fa-4acf-a3f3-0fe4e341fb2c")
-	)
-	(wire
-		(pts
-			(xy 235.712 50.292) (xy 222.25 50.292)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a5fd069-172a-46c5-a65a-c53c090dc609")
-	)
-	(wire
-		(pts
-			(xy 182.88 30.48) (xy 182.88 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e504f68-0705-4049-a019-401272e0e56b")
-	)
-	(wire
-		(pts
-			(xy 102.87 35.56) (xy 105.41 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8fa9a71a-c6a4-4f03-b8eb-9157198d8ca6")
-	)
-	(wire
-		(pts
-			(xy 94.234 132.842) (xy 97.536 132.842)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "910ad6c7-2d11-4404-9308-01dfe8ac62a8")
-	)
-	(wire
-		(pts
-			(xy 108.966 143.256) (xy 108.966 145.288)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "919a1041-9bb9-4d31-aac8-b7d6f1433e8e")
-	)
-	(wire
-		(pts
-			(xy 119.38 124.46) (xy 119.38 127.762)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9587e8cd-a43f-48ce-800d-0baf0a01faa8")
-	)
-	(wire
-		(pts
-			(xy 213.36 90.932) (xy 215.9 90.932)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9739c9d6-19e0-4ad7-b399-3a0be24cc26c")
-	)
-	(wire
-		(pts
-			(xy 90.17 30.48) (xy 90.17 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "99f2af2b-2cb3-4dad-8a7d-777f734c1fe2")
-	)
-	(wire
-		(pts
-			(xy 91.44 30.48) (xy 90.17 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9ba0cea4-09c5-4ffa-8ccc-9a42b3a134ac")
-	)
-	(wire
-		(pts
-			(xy 178.054 35.56) (xy 182.88 35.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9d14c53b-10e7-469b-9930-b027f2e08fb5")
-	)
-	(wire
+	(polyline
 		(pts
-			(xy 194.31 30.48) (xy 198.12 30.48)
+			(xy 36.5656 32.7537) (xy 53.3296 32.7537)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9f7f89bc-ffae-4f02-abd7-5a659edf3d1f")
+		(uuid "04a7f087-29ea-4c36-9d62-cdf86d73a0a0")
 	)
 	(wire
 		(pts
-			(xy 54.102 61.722) (xy 67.31 61.722)
+			(xy 150.368 50.8) (xy 150.368 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a2e44fa2-ac57-49b4-8a04-7becd244023d")
+		(uuid "14e463f8-82a0-4812-ba66-5461d175d855")
 	)
 	(wire
 		(pts
-			(xy 209.042 93.472) (xy 213.36 93.472)
+			(xy 132.588 30.988) (xy 132.588 35.306)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a3bce13a-17a4-4f87-b0fa-9600a093f75e")
+		(uuid "170277dc-8944-4c30-ba50-f4583a0db79a")
 	)
 	(wire
 		(pts
-			(xy 213.36 83.312) (xy 209.042 83.312)
+			(xy 165.1 55.88) (xy 179.578 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a56ccb92-5692-418a-b394-17a026c0529a")
+		(uuid "1e69a1fe-27e0-4b57-801b-9b26248b6f28")
 	)
 	(wire
 		(pts
-			(xy 194.31 35.56) (xy 198.12 35.56)
+			(xy 179.578 55.88) (xy 180.34 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a725c174-0a88-423c-86f3-c37124288acf")
+		(uuid "227a1192-1492-4208-a022-618109e8831d")
 	)
 	(wire
 		(pts
-			(xy 37.846 145.034) (xy 44.958 145.034)
+			(xy 61.214 43.688) (xy 80.01 43.688)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a87de8ae-a64b-4bc8-944b-517dd894fe91")
+		(uuid "2d99ea98-8d4f-40e4-bad1-c3e8ee8b085a")
 	)
 	(wire
 		(pts
-			(xy 90.17 38.1) (xy 90.17 35.56)
+			(xy 132.588 30.988) (xy 150.368 30.988)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a97461c5-061a-4d7a-a44e-e63eefb29b6a")
+		(uuid "30328007-41ad-4cf2-ba82-5ad6034fb240")
 	)
 	(wire
 		(pts
-			(xy 123.19 121.92) (xy 119.38 121.92)
+			(xy 140.462 30.988) (xy 140.462 103.378)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "aa6755dd-b26a-4add-8728-6dea98481bdc")
+		(uuid "3305a086-d797-4f32-8da1-a6a7126350cb")
 	)
 	(wire
 		(pts
-			(xy 213.36 90.932) (xy 213.36 93.472)
+			(xy 259.08 30.988) (xy 252.476 30.988)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ab9fb6a3-8d33-414d-ad60-bd39cccbedb9")
+		(uuid "33e8e545-b1ee-487f-8928-762fb277b803")
 	)
 	(wire
 		(pts
-			(xy 37.846 147.574) (xy 41.148 147.574)
+			(xy 124.714 30.988) (xy 132.588 30.988)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "abfbf3d2-44fc-4c04-b518-1bf46caea6c5")
+		(uuid "4231e4ec-a8cb-401f-9ec6-d4a850da13b1")
 	)
 	(wire
 		(pts
-			(xy 170.942 139.7) (xy 170.942 144.78)
+			(xy 206.756 99.568) (xy 206.756 92.202)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "adf32ec2-13e1-499a-a244-0ec094477f76")
+		(uuid "433d9568-dcf8-410b-9952-1940b33bb1b6")
 	)
 	(wire
 		(pts
-			(xy 209.042 80.772) (xy 213.36 80.772)
+			(xy 76.962 30.734) (xy 85.852 30.734)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b051d5c9-725e-4df9-92e9-70f407757fba")
+		(uuid "4422fb0b-c735-441b-a49c-7c1547a5f7e8")
 	)
 	(wire
 		(pts
-			(xy 191.262 96.012) (xy 196.342 96.012)
+			(xy 80.01 43.688) (xy 80.01 146.304)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b4fff930-055b-4852-bb25-c9858523a50c")
+		(uuid "48a8e6d6-8565-409b-8e9c-8eb487dc6592")
 	)
 	(wire
 		(pts
-			(xy 133.096 173.482) (xy 129.286 173.482)
+			(xy 154.94 50.8) (xy 150.368 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b85b30e3-111f-4c9c-9840-d3b7bb468295")
+		(uuid "4ca1efc2-3539-4327-9882-690e7f28c1fa")
 	)
 	(wire
 		(pts
-			(xy 101.6 30.48) (xy 102.87 30.48)
+			(xy 220.726 148.59) (xy 77.978 148.59)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bbad3541-0700-48dd-aa7c-c66be77f55dd")
+		(uuid "4ef3dae3-785e-4f99-ada9-8b3397a18ad7")
 	)
 	(wire
 		(pts
-			(xy 170.942 122.682) (xy 170.942 124.46)
+			(xy 169.926 50.8) (xy 169.926 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c0e07117-4fcd-4de9-8628-54586644ff69")
+		(uuid "526eae7d-6a67-401d-b5f8-292cffdb94b9")
 	)
 	(wire
 		(pts
-			(xy 198.12 35.56) (xy 202.692 35.56)
+			(xy 77.978 148.59) (xy 77.978 45.974)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c59bcc0e-8dee-4892-8d16-bc5ba4ecd2af")
+		(uuid "546a03a0-4a00-4f91-882c-0253f2c8f3a2")
 	)
 	(wire
 		(pts
-			(xy 133.096 165.862) (xy 129.286 165.862)
+			(xy 206.756 79.248) (xy 220.726 79.248)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c73f378b-4d8f-49f0-8764-9889fca02491")
+		(uuid "566cab1b-c9d7-4281-b6bc-77da6575f888")
 	)
 	(wire
 		(pts
-			(xy 119.38 109.982) (xy 119.38 112.522)
+			(xy 150.368 50.8) (xy 150.368 30.988)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ca4fdf99-16be-44c7-ba41-08c2e32dd814")
+		(uuid "57f8ca32-6e84-4bdb-a2ae-7e7f24ddf439")
 	)
 	(wire
 		(pts
-			(xy 102.87 30.48) (xy 102.87 35.56)
+			(xy 206.756 82.042) (xy 206.756 79.248)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ca74ed7b-d513-41a8-ac4c-7e370b162b5f")
+		(uuid "5d20cd36-bfe4-4bf8-81e5-c70b3e4eadc6")
 	)
 	(wire
 		(pts
-			(xy 213.36 93.472) (xy 213.36 96.012)
+			(xy 199.136 87.122) (xy 179.578 87.122)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cb52a6ff-7801-49cc-b1e7-0fe1a5930525")
+		(uuid "61c309fe-0f28-4445-aed6-0a13571b1172")
 	)
 	(wire
 		(pts
-			(xy 101.6 35.56) (xy 102.87 35.56)
+			(xy 179.578 98.298) (xy 179.578 97.282)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cbd23347-9b7b-4419-87fd-80162e8c901c")
+		(uuid "641a0f4e-85cd-460e-8d9d-81e49fb61db3")
 	)
 	(wire
 		(pts
-			(xy 215.9 75.692) (xy 220.98 75.692)
+			(xy 111.76 30.988) (xy 124.714 30.988)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d4f90966-a846-4f9f-9797-d24e724e7cbd")
+		(uuid "6bded7f9-6472-4136-9170-3d185379ddf7")
 	)
 	(wire
 		(pts
-			(xy 184.15 139.7) (xy 184.15 144.78)
+			(xy 179.578 87.122) (xy 179.578 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d5ec7a69-5631-4970-bb39-058a0de84675")
+		(uuid "6df287a6-d8a3-4039-82ec-8ce5a0453cc2")
 	)
 	(wire
 		(pts
-			(xy 131.318 170.942) (xy 129.286 170.942)
+			(xy 199.136 55.88) (xy 220.726 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d825a7e1-8937-49de-b61a-f540cc9da90f")
+		(uuid "6e8700a6-6550-4c5e-a394-c82ce215a51b")
 	)
 	(wire
 		(pts
-			(xy 84.582 104.14) (xy 88.9 104.14)
+			(xy 77.978 45.974) (xy 61.214 45.974)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d98e9504-b2ec-4154-b69d-f55b18f68f15")
+		(uuid "703d9a78-f1f1-49a8-9eb9-7c29b54b9840")
 	)
 	(wire
 		(pts
-			(xy 231.902 57.912) (xy 231.902 62.23)
+			(xy 189.484 55.88) (xy 189.484 67.056)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dbb195ea-adc4-44dd-ad24-403139caa83d")
+		(uuid "7eedf6eb-6a69-4a89-966a-95682d4ebd3b")
 	)
 	(wire
 		(pts
-			(xy 196.342 140.462) (xy 196.342 144.78)
+			(xy 150.368 111.252) (xy 220.726 111.252)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dcdbbd7e-f23b-4c7e-a2d4-fef5d028123d")
+		(uuid "87d54e3d-dc3e-492f-a369-80e5b73e9b65")
 	)
 	(wire
 		(pts
-			(xy 213.36 96.012) (xy 209.042 96.012)
+			(xy 187.96 55.88) (xy 189.484 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e1db5e3b-6a2a-4e43-9c4b-3df252ac248c")
+		(uuid "88a85247-f623-4309-8067-1898306e804d")
 	)
 	(wire
 		(pts
-			(xy 235.712 55.372) (xy 231.14 55.372)
+			(xy 154.94 55.88) (xy 150.368 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e2c62cac-92ff-4c0b-af19-fdffc04513e0")
+		(uuid "9b4b1689-ede9-4f2b-9fab-aa9ff7b95947")
 	)
-	(wire
+	(polyline
 		(pts
-			(xy 191.262 83.312) (xy 196.342 83.312)
+			(xy 36.322 40.132) (xy 53.086 40.132)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e79630af-6381-44ab-8446-b98a077a1083")
+		(uuid "a94eac04-45b0-4da4-9c20-adf69dfa873e")
 	)
 	(wire
 		(pts
-			(xy 220.472 88.392) (xy 209.042 88.392)
+			(xy 165.1 50.8) (xy 169.926 50.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e79aab4c-6968-44c4-a875-24631faf844b")
+		(uuid "aeea0ea0-7232-41d1-a9a0-0c6febcedf63")
 	)
 	(wire
 		(pts
-			(xy 196.342 123.19) (xy 196.342 125.222)
+			(xy 259.08 25.146) (xy 259.08 30.988)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "eb499411-9872-4db8-95f0-dba68446baa7")
+		(uuid "b32dccee-cd51-46a6-ad30-8446dea25045")
 	)
 	(wire
 		(pts
-			(xy 54.102 54.102) (xy 65.532 54.102)
+			(xy 189.484 75.692) (xy 189.484 74.676)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ed815e63-12c5-4b58-9e5b-fb337f9718fd")
+		(uuid "b3eb03ed-349f-4692-b7bb-ebfbc9fee4d1")
 	)
 	(wire
 		(pts
-			(xy 213.36 78.232) (xy 213.36 80.772)
+			(xy 220.98 40.894) (xy 189.484 40.894)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "efbc5ac7-5c34-4414-a82c-a68a8f6763a5")
+		(uuid "c00eca42-e8ed-4cd8-9688-9e083295c8bc")
 	)
 	(wire
 		(pts
-			(xy 191.262 80.772) (xy 186.182 80.772)
+			(xy 80.01 146.304) (xy 220.726 146.304)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "eff2e4e8-02f0-440c-ae75-af7e87c0231c")
+		(uuid "c12998da-a603-440e-8e66-13391e24615f")
 	)
 	(wire
 		(pts
-			(xy 123.19 124.46) (xy 119.38 124.46)
+			(xy 150.368 114.554) (xy 220.726 114.554)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f060c40c-9349-4bbf-bb0f-e20728c877ed")
+		(uuid "c4fb19ac-9ba1-4e8d-9cf1-921ac458fe4e")
 	)
 	(wire
 		(pts
-			(xy 158.75 122.682) (xy 158.75 123.952)
+			(xy 61.214 30.734) (xy 69.342 30.734)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f082786b-a968-4d17-baaf-2263c46b37bb")
+		(uuid "c7fdc43e-1060-4f14-b948-483b63b4de77")
 	)
 	(wire
 		(pts
-			(xy 184.15 30.48) (xy 182.88 30.48)
+			(xy 179.578 87.122) (xy 179.578 89.662)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f3a27581-87b2-4865-8cd0-61d01e0355b0")
+		(uuid "c8c1fd27-897f-4f30-9afb-06d3602a4e8f")
 	)
 	(wire
 		(pts
-			(xy 235.712 57.912) (xy 231.902 57.912)
+			(xy 189.484 40.894) (xy 189.484 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fa2e613d-ec2f-4038-b10d-ab44b912b42f")
+		(uuid "d32de06f-d696-450f-85c9-d4c1d0839b3b")
 	)
 	(wire
 		(pts
-			(xy 191.262 90.932) (xy 191.262 93.472)
+			(xy 124.714 35.306) (xy 124.714 30.988)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fa9c4b76-fb33-4074-a843-1de2045ca900")
+		(uuid "d4c1d74c-a08f-45b5-bcc9-ace7f5665262")
 	)
 	(wire
 		(pts
-			(xy 184.15 123.19) (xy 184.15 124.46)
+			(xy 189.484 55.88) (xy 191.516 55.88)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "faf4af86-1635-44da-9ec2-1724c8855ab1")
+		(uuid "d9a1c0b3-acef-495f-a5ab-8952855a02fe")
 	)
 	(wire
 		(pts
-			(xy 182.372 85.852) (xy 196.342 85.852)
+			(xy 150.368 30.988) (xy 220.98 30.988)
 		)
 		(stroke
 			(width 0)
 			(type default)
-		)
-		(uuid "fdb69970-4ec8-4e78-b647-7f6b8915302a")
-	)
-	(global_label "VBAT"
-		(shape output)
-		(at 44.958 145.034 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "018c7b27-bf86-4b81-89e1-ffcae1c1f27c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 52.358 145.034 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "MODE_SW_NORMAL_2"
-		(shape output)
-		(at 133.096 168.402 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "05e0d8e0-506d-4e41-99e8-f63097baeff9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 155.5544 168.402 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VUSB_FRONT"
-		(shape output)
-		(at 220.98 75.692 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1a134086-ac7c-478e-a57d-2093eb487fe3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 235.8186 75.692 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "BTN_CAM_CHANGE"
-		(shape output)
-		(at 222.25 47.752 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "1f271240-9050-4a3f-8af0-bfbacc8f7ee2")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 202.5129 47.752 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "DP"
-		(shape bidirectional)
-		(at 220.472 85.852 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "24c523ff-78b1-456a-8bd4-9cff9fb56cec")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 227.1085 85.852 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "AD1"
-		(shape output)
-		(at 67.31 61.722 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "36ca3253-8a44-44cb-9b59-05d7621706eb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 73.8633 61.722 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "LED_4"
-		(shape input)
-		(at 196.342 123.19 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "46626651-a76e-4f56-a932-cf3a2e813899")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 196.342 114.5806 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "MODE_SW_SPORT_2"
-		(shape output)
-		(at 133.096 173.482 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "651e0de0-e4e2-4997-a94a-441067830e34")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 154.1029 173.482 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "AD3"
-		(shape output)
-		(at 222.25 50.292 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7ad95f53-73ac-4876-b825-3c762148b5b0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 215.6967 50.292 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "LED_1"
-		(shape input)
-		(at 158.75 122.682 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "84a24b11-fb91-42e9-847d-8a44b62a3994")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 158.75 114.0726 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "AD_ZOOM"
-		(shape output)
-		(at 96.012 109.22 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "931097b3-f4d3-4d27-930e-4ed0cba5ba5a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 107.6453 109.22 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "BOOT{slash}BTN_LAND"
-		(shape output)
-		(at 105.41 35.56 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "936ae2cb-2848-43bd-98af-da332a025681")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 123.8772 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "AD0"
-		(shape output)
-		(at 67.31 59.182 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "9bb32d90-e5be-4e43-840e-bd57ca938a73")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 73.8633 59.182 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "BUZZER_PWM"
-		(shape input)
-		(at 94.234 132.842 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9d2e0f6a-8f9b-4d57-a3f4-5d3b379a8933")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 78.6699 132.842 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "DM"
-		(shape bidirectional)
-		(at 220.472 88.392 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "b6d58141-a6a7-4580-a214-4608deb8dda1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 227.2899 88.392 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "A5"
-		(shape bidirectional)
-		(at 182.372 85.852 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b775344e-01e9-451e-9c6e-ba8e5f835d0d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 175.9774 85.852 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "VBAT"
-		(shape output)
-		(at 233.172 148.59 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "bad8c482-c954-463a-aba2-b2ed7e1b4d10")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 225.772 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "AD2"
-		(shape output)
-		(at 222.25 52.832 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c480c851-997a-423b-b727-59473bc5749c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 215.6967 52.832 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "BTN_PWR"
-		(shape output)
-		(at 202.692 35.56 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c799c517-73b7-4a47-924f-240a4b432364")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 214.2043 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "BTN_FN"
-		(shape output)
-		(at 67.31 64.262 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "cad97038-6614-4dea-8cac-4b1ca02d0cc1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 77.25 64.262 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "VBAT"
-		(shape input)
-		(at 178.054 35.56 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "cb1478c2-3af4-4eb2-97b1-4e0ef83c32bd")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 170.654 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "LED_2"
-		(shape input)
-		(at 170.942 122.682 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "cb9ba5c0-4106-4f4e-95ff-ddb16b4d6310")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 170.942 114.0726 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "BTN_SHOOT"
-		(shape output)
-		(at 252.73 104.14 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "d3fdb6d1-4f88-4b3a-b199-d15da230a2fc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 239.0405 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "VBAT"
-		(shape output)
-		(at 127 72.39 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "dd6fdf04-ad6c-406c-967a-70eeda055d78")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 134.4 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "MODE_SW_CINE_2"
-		(shape output)
-		(at 133.096 165.862 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "edddd7b4-df6e-4274-ad9e-b322b6f2f691")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 152.4096 165.862 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "LED_3"
-		(shape input)
-		(at 184.15 123.19 90)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ee925edf-54aa-48eb-91fb-dd0b272e8eaa")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 184.15 114.5806 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
 		)
+		(uuid "f0871ac4-2cf2-4e48-b3ef-25e5a43a14c6")
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 186.182 97.282 0)
+		(at 206.756 99.568 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4945,9 +2161,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "02126487-562e-4e68-b6de-018d4cf6a00e")
-		(property "Reference" "#PWR042"
-			(at 186.182 103.632 0)
+		(uuid "02cfcb4e-2cba-4865-8363-1a9f042be087")
+		(property "Reference" "#PWR051"
+			(at 206.756 105.918 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4958,7 +2174,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 186.182 101.727 0)
+			(at 206.756 104.648 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4968,7 +2184,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 186.182 97.282 0)
+			(at 206.756 99.568 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4979,7 +2195,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 186.182 97.282 0)
+			(at 206.756 99.568 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4990,7 +2206,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 186.182 97.282 0)
+			(at 206.756 99.568 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5001,280 +2217,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "69a62e82-c9da-4f7a-a694-ec48c9102471")
+			(uuid "49f8d1d9-0d61-4fa1-81e6-212f2800a11d")
 		)
 		(instances
 			(project "DJI_RC_N1_ESP32"
 				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "#PWR042")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 184.15 128.27 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "08832675-cdc9-4c55-b335-38bb9d871fb7")
-		(property "Reference" "R4"
-			(at 186.69 126.9999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "330"
-			(at 186.69 129.5399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 182.372 128.27 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 184.15 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 184.15 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "898b2738-fbb1-4266-bcda-4b7f7a1f927a")
-		)
-		(pin "1"
-			(uuid "cea5eaf3-7048-48b1-9d16-70e25121d32a")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 158.75 135.382 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0ffedffe-ee44-4b82-971d-7d9608a53e5f")
-		(property "Reference" "D1"
-			(at 161.798 135.6994 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "LED"
-			(at 161.798 138.2394 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 158.75 135.382 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 158.75 135.382 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 158.75 135.382 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 158.75 135.382 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "LL-S192UGC-1B"
-			(at 158.75 135.382 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "26d5c85e-8539-4ef3-b00d-ef2658303fa1")
-		)
-		(pin "2"
-			(uuid "982a81ae-e829-42e3-8bfc-aeeae4e7cb11")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Speaker")
-		(at 128.27 121.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "14fef285-7139-4950-9ca4-8741e0f26a04")
-		(property "Reference" "LS1"
-			(at 132.715 121.9199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Speaker"
-			(at 132.715 124.4599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "footprints:XDCR_CMT-9605-85T"
-			(at 128.27 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 128.016 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Speaker"
-			(at 128.27 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5dabad77-2b1b-4b96-ae99-b41ba16e8188")
-		)
-		(pin "2"
-			(uuid "4fd89709-950a-4874-8a74-d43c71170d18")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "LS1")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -5282,7 +2230,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 196.342 144.78 0)
+		(at 132.588 42.926 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5290,9 +2238,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "222c8ded-c0e2-4d5c-8afb-a16db8c0b503")
-		(property "Reference" "#PWR022"
-			(at 196.342 151.13 0)
+		(fields_autoplaced yes)
+		(uuid "0386ecc4-e223-4cb1-a06f-b8b487f64879")
+		(property "Reference" "#PWR014"
+			(at 132.588 49.276 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5303,7 +2252,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 196.342 149.225 0)
+			(at 132.588 48.768 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5313,7 +2262,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 196.342 144.78 0)
+			(at 132.588 42.926 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5324,7 +2273,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 196.342 144.78 0)
+			(at 132.588 42.926 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5335,7 +2284,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 196.342 144.78 0)
+			(at 132.588 42.926 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5346,102 +2295,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "109b2a18-bfd8-4144-beff-a362618e158f")
+			(uuid "30cd0378-f493-46c8-a442-04c30b9a7d2b")
 		)
 		(instances
 			(project "DJI_RC_N1_ESP32"
 				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "#PWR022")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x05")
-		(at 49.022 59.182 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2546186a-1391-43fe-8a75-5180441c875d")
-		(property "Reference" "J_LEFT_STICK1"
-			(at 49.022 50.292 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "WE 665105131822"
-			(at 49.022 47.752 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_SMD_Wurth:J_Wurth_WR-WTB_665105131822"
-			(at 49.022 59.182 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 49.022 59.182 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 49.022 59.182 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "30ba3287-ca73-4976-904f-7c84f05f1bd9")
-		)
-		(pin "3"
-			(uuid "790242f6-5268-4fa9-98d5-797011cb6650")
-		)
-		(pin "2"
-			(uuid "82a09cb1-03df-4b1f-9cbe-f2a5d6f90788")
-		)
-		(pin "1"
-			(uuid "fdf263e2-f549-4ce8-9168-6c17f71093c3")
-		)
-		(pin "5"
-			(uuid "9ebb8d36-b604-491a-ac2e-6eef3109a828")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "J_LEFT_STICK1")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -5449,7 +2308,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 158.75 145.542 0)
+		(at 124.714 42.926 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5457,9 +2316,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2ff07c26-210b-474f-8226-05f98c4cad67")
-		(property "Reference" "#PWR019"
-			(at 158.75 151.892 0)
+		(fields_autoplaced yes)
+		(uuid "125b5d44-bc0c-41ec-a143-3d8d939caa09")
+		(property "Reference" "#PWR013"
+			(at 124.714 49.276 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5470,7 +2330,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 158.75 149.987 0)
+			(at 124.714 48.768 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5480,7 +2340,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 158.75 145.542 0)
+			(at 124.714 42.926 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5491,7 +2351,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 158.75 145.542 0)
+			(at 124.714 42.926 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5502,7 +2362,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 158.75 145.542 0)
+			(at 124.714 42.926 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5513,2121 +2373,31 @@
 			)
 		)
 		(pin "1"
-			(uuid "49f50d97-d5b6-4565-910f-1e158dcde8a2")
+			(uuid "cd591f26-4cc1-4be7-8842-eac65b5bca94")
 		)
 		(instances
 			(project "DJI_RC_N1_ESP32"
 				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "#PWR019")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 119.38 116.332 0)
-		(mirror y)
+		(lib_id "Device:Battery_Cell")
+		(at 132.588 40.386 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3520a1fd-f892-4f75-894b-2aa8fe09071d")
-		(property "Reference" "R16"
-			(at 116.586 115.0619 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TBD"
-			(at 116.586 117.6019 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 121.158 116.332 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 119.38 116.332 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 119.38 116.332 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "78d05268-b931-49bb-8178-a54a2d17c455")
-		)
-		(pin "1"
-			(uuid "ca67e0dd-7556-457f-8fb2-f6bf7d7e193a")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "R16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "libs:JS203011CQN")
-		(at 116.586 168.402 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "375ec7e8-94ad-4470-b1ff-2acc3ea2d151")
-		(property "Reference" "SW_MODE1"
-			(at 116.586 158.242 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "JS203011CQN"
-			(at 116.586 160.782 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "footprints:SW_JS203011CQN"
-			(at 116.586 168.402 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Datasheet" "https://www.littelfuse.com/assetdocs/littelfuse-c-k-slide-js-series-datasheet?assetguid=aba42b08-0d2c-423b-813d-a2faa5a3bb14"
-			(at 116.586 168.402 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Slide Switch DP3T Through Hole"
-			(at 116.586 168.402 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MF" "C&K"
-			(at 116.586 168.402 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "5.5mm"
-			(at 116.586 168.402 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "CREATOR" "ASHISH"
-			(at 116.586 168.402 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Price" "None"
-			(at 116.586 168.402 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "PARTREV" "VL"
-			(at 116.586 168.402 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "VERIFIER" ""
-			(at 116.586 168.402 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MP" "JS203011CQN"
-			(at 116.586 168.402 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Availability" "In Stock"
-			(at 116.586 168.402 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "C&K"
-			(at 116.586 168.402 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(pin "7"
-			(uuid "07899adc-f7a0-4e90-a2f8-7811a902e2bb")
-		)
-		(pin "1"
-			(uuid "06019e03-c81a-4118-93da-60801ecd97d3")
-		)
-		(pin "5"
-			(uuid "5a2f2b6c-3604-4c11-ab83-04f242405c40")
-		)
-		(pin "4"
-			(uuid "82ab0e59-13f4-47c2-8497-e67261d06985")
-		)
-		(pin "3"
-			(uuid "d2932df5-837a-4f85-8553-52e101f60186")
-		)
-		(pin "2"
-			(uuid "b8e02632-7f14-4b12-bbae-50d78cea368c")
-		)
-		(pin "6"
-			(uuid "7ae14fee-00e0-4f8b-90f2-ecf3558c25d6")
-		)
-		(pin "8"
-			(uuid "997efd03-cfa3-4530-8890-ea0cce8ceb48")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "SW_MODE1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 79.502 106.68 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3e52cdd9-c949-4e04-a95b-9d12a223edb9")
-		(property "Reference" "J_ZOOM1"
-			(at 79.502 100.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "WE 665103131822"
-			(at 79.502 112.395 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_SMD_Wurth:J_Wurth_WR-WTB_665103131822"
-			(at 79.502 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 79.502 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 79.502 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "9ed28c92-4727-4065-b3c7-a076a6314a70")
-		)
-		(pin "2"
-			(uuid "dc1d6915-09ea-4d05-aea1-3379f07e3034")
-		)
-		(pin "1"
-			(uuid "17fbdeee-cd8b-460a-994c-56b83315175c")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "J_ZOOM1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 170.942 144.78 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3f56cbc3-bb28-419e-97c3-46465b69b453")
-		(property "Reference" "#PWR020"
-			(at 170.942 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 170.942 149.225 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 170.942 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 170.942 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 170.942 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "14994331-97cf-42bf-b6b6-151de9236f88")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "#PWR020")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 87.122 101.092 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "406cc4aa-4fff-4ba4-b1ca-574c1d2dd13e")
-		(property "Reference" "#PWR02"
-			(at 87.122 104.902 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 87.122 96.647 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 87.122 101.092 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.122 101.092 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 87.122 101.092 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7cdbf8a6-2a8f-43ac-b2f5-72158131c580")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "#PWR02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 244.602 148.59 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "437c9ef3-2f5a-4967-a650-4858fc34ef68")
-		(property "Reference" "J_BAT_R1"
-			(at 244.602 139.7 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x02"
-			(at 244.602 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_Molex:Molex_PicoBlade_53261-0271_1x02-1MP_P1.25mm_Horizontal"
-			(at 244.602 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.tme.eu/Document/47639fb0f80014be1d7c7338f2cf79ed/MX-53261-0271.pdf"
-			(at 244.602 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 244.602 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "1b08b2b9-e4c7-4389-9929-982fbff52ee1")
-		)
-		(pin "1"
-			(uuid "a86a1765-e524-4194-b530-dbebb5f43bf1")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "J_BAT_R1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 184.15 135.89 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "44ea6773-52d6-4429-8583-5ac2e1634fd2")
-		(property "Reference" "D3"
-			(at 187.706 136.2074 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "LED"
-			(at 187.706 138.7474 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 184.15 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 184.15 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 184.15 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "LL-S192UGC-1B"
-			(at 184.15 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cba54017-1946-4bc7-91b9-0b30918503d0")
-		)
-		(pin "2"
-			(uuid "92a3fbab-53d2-4033-ae42-d2449a918e3d")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "D3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 119.38 145.288 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5a194070-2b79-4f7a-91f8-e9ad0055c9fc")
-		(property "Reference" "#PWR032"
-			(at 119.38 151.638 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 119.38 149.733 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 119.38 145.288 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 119.38 145.288 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 119.38 145.288 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c5393f94-f84f-481a-9b14-d353c89931d1")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "#PWR032")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 108.966 145.288 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5bf5a473-c3a5-46f7-8cc2-fe64c3069682")
-		(property "Reference" "#PWR055"
-			(at 108.966 151.638 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 108.966 149.733 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 108.966 145.288 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 108.966 145.288 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 108.966 145.288 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2287057a-9fef-4c05-98e9-65234cf50a70")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "#PWR055")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x05")
-		(at 240.792 52.832 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6190a418-9327-496e-9289-6afb3f3029c4")
-		(property "Reference" "J_RIGHT_STICK1"
-			(at 240.792 44.577 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "WE 665105131822"
-			(at 240.792 44.577 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_SMD_Wurth:J_Wurth_WR-WTB_665105131822"
-			(at 240.792 52.832 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 240.792 52.832 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 240.792 52.832 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "55fcc205-33c6-4680-9a2d-ad19bc5d2eee")
-		)
-		(pin "3"
-			(uuid "b40552c2-f3e6-4881-a050-55b4d2ad4a3c")
-		)
-		(pin "2"
-			(uuid "16335f77-fe06-44a8-b7f4-2da2f704bf4d")
-		)
-		(pin "1"
-			(uuid "31125e7b-c1aa-416e-b87e-563a5771c8a4")
-		)
-		(pin "5"
-			(uuid "9ccb1c74-4040-4e15-90bd-9445556f4d24")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "J_RIGHT_STICK1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 88.9 111.252 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "69673d74-c0b5-4c93-af92-ae1c987ea33e")
-		(property "Reference" "#PWR06"
-			(at 88.9 117.602 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 88.9 115.697 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 88.9 111.252 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.9 111.252 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 88.9 111.252 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b8c01514-de18-4321-94fd-882dd415b25b")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 32.766 145.034 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "69c6b356-320c-49c2-82eb-177a712f097f")
-		(property "Reference" "J_BAT_L1"
-			(at 32.766 153.924 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x02"
-			(at 32.766 151.384 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_Molex:Molex_PicoBlade_53261-0271_1x02-1MP_P1.25mm_Horizontal"
-			(at 32.766 145.034 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.tme.eu/Document/47639fb0f80014be1d7c7338f2cf79ed/MX-53261-0271.pdf"
-			(at 32.766 145.034 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 32.766 145.034 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "347d8d5c-ecfe-473c-af19-df76c61ba5d9")
-		)
-		(pin "1"
-			(uuid "88a351e4-7d34-49af-8193-29bcbccaf381")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "J_BAT_L1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 196.342 136.652 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "77e4711a-8324-410f-840e-73f63ea77fbd")
-		(property "Reference" "D4"
-			(at 200.152 136.9694 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "LED"
-			(at 200.152 139.5094 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 196.342 136.652 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 196.342 136.652 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 196.342 136.652 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 196.342 136.652 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "LL-S192UGC-1B"
-			(at 196.342 136.652 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "16920d6b-ae1e-4cd0-a353-db73d013bfb6")
-		)
-		(pin "2"
-			(uuid "3bd7e501-909b-4913-a04c-6178de77999f")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "D4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 231.14 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7bd95b41-763a-4f42-8f41-3a2d697e6a88")
-		(property "Reference" "#PWR03"
-			(at 231.14 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 231.14 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 231.14 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 231.14 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 231.14 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e74b0524-37cd-46de-96ce-287ed4507910")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "#PWR03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 196.342 129.032 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7cdff324-6211-47bd-8ada-ed142ade5562")
-		(property "Reference" "R5"
-			(at 198.247 127.7619 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "330"
-			(at 198.247 130.3019 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 194.564 129.032 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 196.342 129.032 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 196.342 129.032 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "285ca1ad-fc29-4f23-9447-9356b29d9657")
-		)
-		(pin "1"
-			(uuid "e465273f-5efa-49d3-a8fe-2261d6061aa9")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_DPST")
-		(at 96.52 33.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "850de9d1-bfed-433f-b0d6-1c8fb98b931d")
-		(property "Reference" "SW1"
-			(at 96.52 23.495 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_DPST"
-			(at 96.52 26.035 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "footprints:SKRPABE010"
-			(at 96.52 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Double Pole Single Throw (DPST) Switch"
-			(at 96.52 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "5d52077b-94e6-47dd-b3bd-8e4e3dc51f9e")
-		)
-		(pin "3"
-			(uuid "eae14d74-dd22-4c5a-8332-8264e7d0c098")
-		)
-		(pin "1"
-			(uuid "8368e391-2cdf-496f-bec6-c25546e530d9")
-		)
-		(pin "2"
-			(uuid "c91b79f4-99ee-43cb-ba68-3fe8dadc0e31")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "SW1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 77.47 121.285 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "86b564fe-f3eb-4eb4-a520-376284fca874")
-		(property "Reference" "H2"
-			(at 80.645 120.0149 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 80.645 122.5549 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_2mm"
-			(at 77.47 121.285 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 77.47 121.285 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 77.47 121.285 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "H2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 257.302 108.712 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8ae6d99c-86b1-4496-8238-369a8880d8e1")
-		(property "Reference" "#PWR07"
-			(at 257.302 115.062 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 257.302 113.157 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 257.302 108.712 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 257.302 108.712 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 257.302 108.712 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e0042d24-2919-452b-8f11-b7607f20995a")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "#PWR07")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 131.318 176.784 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8d20a495-8ec8-42af-80a0-9b45d8200dc8")
-		(property "Reference" "#PWR028"
-			(at 131.318 183.134 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 131.318 181.229 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 131.318 176.784 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 131.318 176.784 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 131.318 176.784 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cbecb662-d7d7-45bd-8a0d-eca627fd0ad4")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "#PWR028")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 108.966 139.446 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8da9268c-363f-4f8e-a8b6-18ca045e5313")
-		(property "Reference" "R7"
-			(at 106.172 138.1759 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "100K"
-			(at 106.172 140.7159 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 107.188 139.446 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 108.966 139.446 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 108.966 139.446 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c56ee3c8-9e43-42df-b7a3-47c3d2376ba2")
-		)
-		(pin "1"
-			(uuid "829ccf75-57ed-4d20-9725-581290072268")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 158.75 127.762 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8e381b63-b64f-4f15-89b7-db4f01e7fbab")
-		(property "Reference" "R2"
-			(at 161.29 126.4919 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "330"
-			(at 161.29 129.0319 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 156.972 127.762 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 158.75 127.762 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 158.75 127.762 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "cfb2ad07-5a86-41b8-87c5-713dddd55cb8")
-		)
-		(pin "1"
-			(uuid "d688c4fa-4960-41de-9e3c-eb12ae01f414")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 236.474 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "94e6ac6c-bfdb-4f61-84f7-9244bd451c17")
-		(property "Reference" "H5"
-			(at 239.649 129.5399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 239.649 132.0799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_2mm"
-			(at 236.474 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 236.474 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 236.474 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "H5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 90.17 38.1 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a1bac229-3c17-474b-8d5a-03514bd148ca")
-		(property "Reference" "#PWR012"
-			(at 90.17 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 90.17 42.545 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 90.17 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 90.17 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 90.17 38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b7702f66-2ccb-44dc-b10f-a65f25893bcb")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 65.532 68.072 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a8765141-9b4a-49b9-a074-d1c601ee173b")
-		(property "Reference" "#PWR01"
-			(at 65.532 74.422 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 65.532 72.517 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 65.532 68.072 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 65.532 68.072 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 65.532 68.072 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d5510687-204c-43e0-980e-f289853010ad")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_02x08_Odd_Even")
-		(at 201.422 85.852 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
 		(on_board no)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b0d702db-06eb-45b3-ab3f-9a65129d6883")
-		(property "Reference" "J1"
-			(at 202.692 72.517 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_02x08_Odd_Even"
-			(at 202.692 75.057 0)
+		(uuid "16eb4825-7579-4040-8e81-9f675379b2e5")
+		(property "Reference" "BT1"
+			(at 135.89 37.2744 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7635,10 +2405,23 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
+			)
+		)
+		(property "Value" "Battery_Cell"
+			(at 135.89 39.8144 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 201.422 85.852 0)
+			(at 132.588 38.862 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7649,7 +2432,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 201.422 85.852 0)
+			(at 132.588 38.862 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7659,8 +2442,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, double row, 02x08, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 201.422 85.852 0)
+		(property "Description" "Single-cell battery"
+			(at 132.588 40.386 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7670,58 +2453,166 @@
 				)
 			)
 		)
-		(pin "13"
-			(uuid "57f8997e-5e71-490a-b0b0-0deaff0885b2")
+		(property "Sim.Device" "V"
+			(at 132.588 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" "DC"
+			(at 132.588 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 132.588 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "1"
-			(uuid "ae57fa5a-9c44-47a9-bd02-9cbae6cf5def")
-		)
-		(pin "12"
-			(uuid "d39e5753-02b4-4e61-96c9-154228ed24e1")
-		)
-		(pin "9"
-			(uuid "27e0a616-19ed-4704-a544-11b18010fb0a")
-		)
-		(pin "8"
-			(uuid "7eff3909-189a-4259-a9d9-cc8e1b94de02")
-		)
-		(pin "10"
-			(uuid "1823d94d-32e7-4c33-8795-5bb43f0046a0")
-		)
-		(pin "11"
-			(uuid "e819a5ab-1b01-4aca-8ee5-3e339a7e48ca")
+			(uuid "e22c1dad-12cf-4090-bc9e-a5d876c133e0")
 		)
 		(pin "2"
-			(uuid "0d262bed-8eb3-4855-b835-6909c52b9b77")
-		)
-		(pin "15"
-			(uuid "8a2cd08f-8792-40de-b45d-a57ba42291df")
-		)
-		(pin "16"
-			(uuid "36d83f5c-6ece-4287-b0f9-1e67f3d3f192")
-		)
-		(pin "7"
-			(uuid "c36d50f8-ea6f-429f-91a7-363370635d42")
-		)
-		(pin "14"
-			(uuid "3d241962-4bf5-4dfb-b0c2-c1b4e6de4967")
-		)
-		(pin "5"
-			(uuid "cd36a37f-e439-4593-af1b-09b0a701cbd5")
-		)
-		(pin "6"
-			(uuid "cfb79768-60c8-45b6-907f-476e7a390338")
-		)
-		(pin "3"
-			(uuid "99cca60d-afaa-4fa1-8b96-6ec9096bcebe")
-		)
-		(pin "4"
-			(uuid "660027ef-dc58-4796-9386-36b67b5ebdcc")
+			(uuid "c3ca006c-15af-450f-b48d-412f653ab55c")
 		)
 		(instances
 			(project "DJI_RC_N1_ESP32"
 				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "J1")
+					(reference "BT1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:Battery_Cell")
+		(at 124.714 40.386 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3cb28fc8-d539-4df6-996b-e3e9735e623a")
+		(property "Reference" "BT2"
+			(at 128.016 37.2744 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Battery_Cell"
+			(at 128.016 39.8144 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.714 38.862 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.714 38.862 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single-cell battery"
+			(at 124.714 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "V"
+			(at 124.714 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" "DC"
+			(at 124.714 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 124.714 40.386 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cf4fc851-d565-4e6d-9804-9b4d20c4f629")
+		)
+		(pin "2"
+			(uuid "e95a22ab-7df5-46f2-bb50-c7312fcc9f39")
+		)
+		(instances
+			(project "DJI_RC_N1_ESP32"
+				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
+					(reference "BT2")
 					(unit 1)
 				)
 			)
@@ -7729,8 +2620,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 236.982 151.13 0)
-		(mirror y)
+		(at 179.578 98.298 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7739,9 +2629,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b1628d47-590c-4178-b6ca-7c7820578475")
-		(property "Reference" "#PWR08"
-			(at 236.982 157.48 0)
+		(uuid "437a76f6-fa2a-49ec-a465-946566394939")
+		(property "Reference" "#PWR052"
+			(at 179.578 104.648 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7752,7 +2642,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 236.982 155.575 0)
+			(at 179.578 103.378 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7762,7 +2652,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 236.982 151.13 0)
+			(at 179.578 98.298 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7773,7 +2663,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 236.982 151.13 0)
+			(at 179.578 98.298 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7784,7 +2674,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 236.982 151.13 0)
+			(at 179.578 98.298 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7795,833 +2685,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "45125b73-1261-43d8-9a63-0108a1facccf")
+			(uuid "58fae73b-c7a6-4c03-8df2-b8149e6e2d94")
 		)
 		(instances
 			(project "DJI_RC_N1_ESP32"
 				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "#PWR08")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 41.148 150.114 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b7d607cd-1135-4afd-a408-ab973a1f81b0")
-		(property "Reference" "#PWR09"
-			(at 41.148 156.464 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 41.148 155.194 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 41.148 150.114 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 41.148 150.114 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 41.148 150.114 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "93af2e3a-f07a-4368-8672-181cb3b76135")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "#PWR09")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 170.942 128.27 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b872eddd-2af1-478f-a77d-a021d6adc919")
-		(property "Reference" "R3"
-			(at 172.847 126.9999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "330"
-			(at 172.847 129.5399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 169.164 128.27 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 170.942 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 170.942 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "3762616e-0e97-466a-b7ea-2ce13dde73ba")
-		)
-		(pin "1"
-			(uuid "59e964ac-ac0e-4b1a-ab66-1b809f571083")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 59.182 49.53 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bcb9794e-ccc8-49fd-a893-2c5dafb3ea3a")
-		(property "Reference" "#PWR05"
-			(at 59.182 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 59.182 45.085 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 59.182 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 59.182 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 59.182 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ea93f034-0d01-4f7e-9347-d6d26aebbc0e")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 119.38 109.982 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bf273b42-c07e-431e-a865-17c3c4f83c8a")
-		(property "Reference" "#PWR038"
-			(at 119.38 113.792 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 119.38 105.537 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 119.38 109.982 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 119.38 109.982 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 119.38 109.982 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ea4854d7-0a27-4aba-b685-8c47aae437e4")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "#PWR038")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 231.902 62.23 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c1230b90-21be-4e8c-bcab-90e41df0ed05")
-		(property "Reference" "#PWR04"
-			(at 231.902 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 231.902 66.675 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 231.902 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 231.902 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 231.902 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0dd157e8-c994-43d7-8abf-3a22a2575a0e")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "#PWR04")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_DPST")
-		(at 189.23 33.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c1a6986e-6bb2-42d6-bcef-fc5668542a33")
-		(property "Reference" "SW2"
-			(at 189.23 23.495 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_DPST"
-			(at 189.23 26.035 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "footprints:SKRPABE010"
-			(at 189.23 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 189.23 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Double Pole Single Throw (DPST) Switch"
-			(at 189.23 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "c85351e7-3aa4-4149-a6c8-d0fbfa0790ed")
-		)
-		(pin "3"
-			(uuid "a9de446b-b8f5-45d7-8caf-ffb660a5e3dd")
-		)
-		(pin "1"
-			(uuid "935948cf-9e40-422a-b85a-1e8e29a409ae")
-		)
-		(pin "2"
-			(uuid "16835174-4b87-4e87-9c07-cb293140fe36")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "SW2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 170.942 135.89 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c1fe9b20-6462-4010-9437-b6d628243e1d")
-		(property "Reference" "D2"
-			(at 174.244 136.2074 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "LED"
-			(at 174.244 138.7474 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
-			(at 170.942 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 170.942 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 170.942 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 170.942 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "LL-S192UGC-1B"
-			(at 170.942 135.89 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f39bc6d9-6dc8-4b00-b194-78b5b255ac0d")
-		)
-		(pin "2"
-			(uuid "9836bd2d-cbfd-477c-8191-36aeccda7615")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 101.346 132.842 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c6c42ee9-f6b3-4e68-b1d9-b9cf0d26e324")
-		(property "Reference" "R6"
-			(at 101.346 127 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100"
-			(at 101.346 129.54 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 101.346 134.62 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 101.346 132.842 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 101.346 132.842 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a5162d0a-bf93-473f-bb97-6c316edd9f8e")
-		)
-		(pin "1"
-			(uuid "bae6443a-1b47-4338-b3ca-bca08180ccf0")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "R6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 159.766 182.626 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c91c1eb6-65f6-4624-9d1e-113251173447")
-		(property "Reference" "H4"
-			(at 162.941 181.3559 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 162.941 183.8959 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_2mm"
-			(at 159.766 182.626 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 159.766 182.626 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 159.766 182.626 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "H4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 264.16 106.68 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d0e57ceb-44fd-4e57-80e7-f31b57a96a16")
-		(property "Reference" "J4"
-			(at 264.16 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "WE 665102131822"
-			(at 264.16 100.33 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_SMD_Wurth:J_Wurth_WR-WTB_665102131822"
-			(at 264.16 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 264.16 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 264.16 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f09050e0-8ea1-4d07-9667-9a5ec0cc9dd4")
-		)
-		(pin "1"
-			(uuid "4c082982-0655-416c-9e3c-11337d676ce6")
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "J4")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -8629,7 +2698,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:BSS138")
-		(at 116.84 132.842 0)
+		(at 204.216 87.122 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8637,9 +2706,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e566318b-591c-4034-8015-21ab348a297d")
-		(property "Reference" "Q4"
-			(at 122.555 131.5719 0)
+		(fields_autoplaced yes)
+		(uuid "4b2d6bd0-86c6-4022-a7ac-ea50de561650")
+		(property "Reference" "Q1"
+			(at 210.566 85.8519 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8649,8 +2719,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BSS670S2"
-			(at 122.555 134.1119 0)
+		(property "Value" "BSS138"
+			(at 210.566 88.3919 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8661,7 +2731,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 121.92 134.747 0)
+			(at 209.296 89.027 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8674,7 +2744,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
-			(at 121.92 136.652 0)
+			(at 209.296 90.932 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8686,7 +2756,7 @@
 			)
 		)
 		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
-			(at 116.84 132.842 0)
+			(at 204.216 87.122 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8697,59 +2767,161 @@
 			)
 		)
 		(pin "2"
-			(uuid "f452d1bf-8484-4420-80fb-836b0c0901ea")
+			(uuid "e6dd8d5a-c296-4e0a-80da-8b83df895743")
 		)
 		(pin "3"
-			(uuid "3689b52e-235b-4f89-9787-f1c9f9fb8335")
+			(uuid "9c71250f-99d4-4c91-8f26-055b660ab282")
 		)
 		(pin "1"
-			(uuid "5381730a-cbd9-42de-86f0-20590783b00c")
+			(uuid "f5c99bdb-491d-43c7-8cc1-c816e8562217")
 		)
 		(instances
 			(project "DJI_RC_N1_ESP32"
 				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "Q4")
+					(reference "Q1")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 35.56 40.005 0)
+		(lib_id "Diode:LL4148")
+		(at 184.15 55.88 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ed98424e-61f7-4647-8ede-cee389a02900")
-		(property "Reference" "H1"
-			(at 38.1 38.7349 0)
+		(uuid "5de5c8c3-1814-4a6a-8c94-2fcfcfd021d5")
+		(property "Reference" "D6"
+			(at 184.15 50.038 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "MountingHole"
-			(at 38.1 41.2749 0)
+		(property "Value" "LL4148"
+			(at 184.15 52.578 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2mm"
-			(at 35.56 40.005 0)
+		(property "Footprint" "Diode_SMD:D_MiniMELF"
+			(at 184.15 51.435 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/85557/ll4148.pdf"
+			(at 184.15 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, MiniMELF"
+			(at 184.15 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 184.15 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 184.15 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dfa50a69-8baf-4b4e-ade7-4d92a8088deb")
+		)
+		(pin "2"
+			(uuid "d9eea6b7-e27e-45d4-9ac0-f64daa50e8e9")
+		)
+		(instances
+			(project "DJI_RC_N1_ESP32"
+				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 259.08 25.146 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "61bb12a0-8aba-47f5-acad-dfed2e0f4e72")
+		(property "Reference" "#PWR053"
+			(at 259.08 28.956 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 259.08 20.701 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 259.08 25.146 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8760,7 +2932,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 35.56 40.005 0)
+			(at 259.08 25.146 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8770,8 +2942,8 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole without connection"
-			(at 35.56 40.005 0)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 259.08 25.146 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8780,19 +2952,104 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "1"
+			(uuid "5012a1b0-fd85-4791-8c23-bfba234f800d")
 		)
 		(instances
 			(project "DJI_RC_N1_ESP32"
 				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "H1")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 217.932 97.282 0)
+		(lib_id "Diode:PMEG10010ELR")
+		(at 73.152 30.734 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9f5318e9-f5bd-46a4-b119-6f1ba3347c03")
+		(property "Reference" "D7"
+			(at 72.136 25.146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "PMEG10010ELR"
+			(at 66.294 27.686 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:Nexperia_CFP3_SOD-123W"
+			(at 73.152 26.289 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG10010ELR.pdf"
+			(at 73.152 30.734 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V, 1A low leakage current MEGA Schottky barrier rectifier, SOD-123W"
+			(at 73.152 30.734 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0e354acd-0f38-4aa6-868a-9ac4dc5334c7")
+		)
+		(pin "2"
+			(uuid "78e158d2-4b68-4f39-9b91-cbea10acaa50")
+		)
+		(instances
+			(project "DJI_RC_N1_ESP32"
+				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:LL4148")
+		(at 195.326 55.88 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8801,9 +3058,111 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "f2e322ac-c88b-4543-b27d-84511be144c6")
-		(property "Reference" "#PWR046"
-			(at 217.932 103.632 0)
+		(uuid "b8b50733-0a75-486c-b789-f64f03d6d60c")
+		(property "Reference" "D5"
+			(at 195.326 50.038 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LL4148"
+			(at 195.326 52.578 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_MiniMELF"
+			(at 195.326 51.435 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/85557/ll4148.pdf"
+			(at 195.326 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "100V 0.15A standard switching diode, MiniMELF"
+			(at 195.326 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 195.326 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 195.326 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "84bea5fb-9058-423b-b1c3-e6b6200f5897")
+		)
+		(pin "2"
+			(uuid "7903fc60-f150-4936-ad56-152c65cceeff")
+		)
+		(instances
+			(project "DJI_RC_N1_ESP32"
+				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 189.484 75.692 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "babac9f2-32b5-4785-ab3c-a1aa0bcb0598")
+		(property "Reference" "#PWR047"
+			(at 189.484 82.042 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8814,7 +3173,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 217.932 101.727 0)
+			(at 189.484 80.772 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8824,7 +3183,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 217.932 97.282 0)
+			(at 189.484 75.692 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8835,7 +3194,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.932 97.282 0)
+			(at 189.484 75.692 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8846,7 +3205,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 217.932 97.282 0)
+			(at 189.484 75.692 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8857,172 +3216,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "feafa921-94c4-449f-b1a4-1ab2aa6a94a7")
+			(uuid "4add49a5-930d-49db-9c93-14e3067328f6")
 		)
 		(instances
 			(project "DJI_RC_N1_ESP32"
 				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "#PWR046")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 75.438 179.07 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f377085e-579c-48c5-907b-db0f37495449")
-		(property "Reference" "H3"
-			(at 78.613 177.7999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 78.613 180.3399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_2mm"
-			(at 75.438 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 75.438 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 75.438 179.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "H3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 265.43 81.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f5d49919-3635-4931-b474-7ddd8f444b2e")
-		(property "Reference" "H6"
-			(at 268.605 80.0099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 268.605 82.5499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_2mm"
-			(at 265.43 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 265.43 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 265.43 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "DJI_RC_N1_ESP32"
-				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "H6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 184.15 144.78 0)
+		(lib_id "Switch:SW_DPST")
+		(at 160.02 53.34 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9030,10 +3237,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "fc8469f2-5b7b-4ed2-b6e7-584368ecb77c")
-		(property "Reference" "#PWR021"
-			(at 184.15 151.13 0)
-			(hide yes)
+		(uuid "d86a8bb5-c991-4787-81b2-5bfca162f7ab")
+		(property "Reference" "SW2"
+			(at 160.02 43.815 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9042,8 +3248,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 184.15 149.225 0)
+		(property "Value" "SW_DPST"
+			(at 160.02 46.355 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9052,8 +3258,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 184.15 144.78 0)
+		(property "Footprint" "footprints:SKRPABE010"
+			(at 160.02 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9064,7 +3270,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 184.15 144.78 0)
+			(at 160.02 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9074,8 +3280,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 184.15 144.78 0)
+		(property "Description" "Double Pole Single Throw (DPST) Switch"
+			(at 160.02 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9084,27 +3290,199 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "4"
+			(uuid "a636922d-cfd4-45a6-8dfd-79888d078e1e")
+		)
+		(pin "3"
+			(uuid "0db85f0f-754e-4ffc-8eca-08e4e539e98d")
 		)
 		(pin "1"
-			(uuid "8fdbb6b5-ca0a-4ced-84a5-dff5fc8bc1d0")
+			(uuid "32075c3a-5512-492d-ae53-f09d9c30884e")
+		)
+		(pin "2"
+			(uuid "0637e7bb-f816-4612-95ef-c28a8e05e844")
 		)
 		(instances
 			(project "DJI_RC_N1_ESP32"
 				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
-					(reference "#PWR021")
+					(reference "SW2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 179.578 93.472 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "deb2d2ad-5963-4249-b0b8-27e1bab15dd4")
+		(property "Reference" "R26"
+			(at 181.61 92.2019 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100K"
+			(at 181.61 94.7419 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 181.356 93.472 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.578 93.472 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 179.578 93.472 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fe68129e-6d33-485a-9e57-b69934979e01")
+		)
+		(pin "1"
+			(uuid "3afb6c00-ac79-4e83-b853-8f1e0be08101")
+		)
+		(instances
+			(project "DJI_RC_N1_ESP32"
+				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
+					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 189.484 70.866 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ec68df6f-103a-413d-ac08-18b6bd44d561")
+		(property "Reference" "R24"
+			(at 191.516 69.5959 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "470K"
+			(at 191.516 72.1359 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 191.262 70.866 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.484 70.866 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 189.484 70.866 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "52a4ac28-c46b-4c78-bb85-ddebe26a741c")
+		)
+		(pin "1"
+			(uuid "9cbb7469-95e4-44d2-a0c3-f4dcdedc8be9")
+		)
+		(instances
+			(project "DJI_RC_N1_ESP32"
+				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
+					(reference "R24")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(sheet
-		(at 88.9 52.832)
-		(size 35.052 24.638)
+		(at 21.082 146.558)
+		(size 43.688 40.894)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
@@ -9112,9 +3490,9 @@
 		(fill
 			(color 0 0 0 0)
 		)
-		(uuid "6ed98995-28e6-46a6-b764-a55ecfd60cb8")
-		(property "Sheetname" "Charger and +3.3 DCDC"
-			(at 88.9 52.1204 0)
+		(uuid "6a803b1c-33e7-4c2c-84a1-6972af71f6b7")
+		(property "Sheetname" "Board connectors and other peripherals"
+			(at 24.384 165.862 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9124,8 +3502,55 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "charger.kicad_sch"
-			(at 88.9 78.1816 0)
+		(property "Sheetfile" "board connectors.kicad_sch"
+			(at 21.082 188.0366 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DJI_RC_N1_ESP32"
+				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 85.852 25.654)
+		(size 25.908 9.652)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6addc43e-1d8b-4ddf-adb2-6f40db716505")
+		(property "Sheetname" "MCP73833 based charger"
+			(at 86.36 28.448 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCP73833 charger.kicad_sch"
+			(at 85.852 35.8906 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9136,8 +3561,8 @@
 			)
 		)
 		(pin "VBAT" output
-			(at 123.952 72.39 0)
-			(uuid "8cb79d2c-15d4-4922-afb1-eac1a05f97ba")
+			(at 111.76 30.988 0)
+			(uuid "1a4258fe-6bdf-42dd-872d-8e5b641a6b6b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9145,9 +3570,85 @@
 				(justify right)
 			)
 		)
-		(pin "PWR_BTN_PRESSED" output
-			(at 123.952 62.23 0)
-			(uuid "a7700533-5b8f-4228-9410-763d7b4bd5d0")
+		(pin "VUSB_IN" input
+			(at 85.852 30.734 180)
+			(uuid "43a011bb-58b9-4ad2-a5e8-1264c4dcb0ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "DJI_RC_N1_ESP32"
+				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 220.98 24.638)
+		(size 31.496 18.542)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "6ed98995-28e6-46a6-b764-a55ecfd60cb8")
+		(property "Sheetname" "TPS631000 based buck boost"
+			(at 222.25 27.432 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "charger.kicad_sch"
+			(at 220.98 43.7646 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DCDC_EN" input
+			(at 220.98 40.894 180)
+			(uuid "fa183950-8e84-4338-b726-479fce921f31")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VBAT" output
+			(at 220.98 30.988 180)
+			(uuid "1eb39eaa-685d-4dc8-a081-4687237faa7c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VOUT" output
+			(at 252.476 30.988 0)
+			(uuid "47e0245b-fd15-4ddb-93e5-74a770564687")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9164,8 +3665,8 @@
 		)
 	)
 	(sheet
-		(at 140.97 53.34)
-		(size 35.56 24.892)
+		(at 220.726 49.276)
+		(size 32.004 103.632)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -9179,8 +3680,8 @@
 			(color 0 0 0 0)
 		)
 		(uuid "9ea93403-e75c-49e0-ba45-64552c0c634a")
-		(property "Sheetname" "ESP"
-			(at 140.97 52.6284 0)
+		(property "Sheetname" "ESP32-S3-WROOM"
+			(at 220.726 48.5644 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9191,7 +3692,7 @@
 			)
 		)
 		(property "Sheetfile" "esp32.kicad_sch"
-			(at 140.97 78.6896 0)
+			(at 220.726 153.4926 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9202,8 +3703,58 @@
 			)
 		)
 		(pin "BTN_PWR_MCU" input
-			(at 140.97 61.976 180)
+			(at 220.726 79.248 180)
 			(uuid "a3bb2adf-573c-4a25-a4e8-d02bf13cea72")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_DN" bidirectional
+			(at 220.726 146.304 180)
+			(uuid "d8758671-4cb8-44e9-bf32-ff5c7e09b7fa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_DP" bidirectional
+			(at 220.726 148.59 180)
+			(uuid "e2875133-3ac1-4bda-8738-a4014dc41814")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "KEEP_PWR" output
+			(at 220.726 55.88 180)
+			(uuid "3810fff4-6056-411e-84c3-fcdca161c20d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "AD_VBAT" input
+			(at 220.726 114.554 180)
+			(uuid "c8706cb7-2821-403a-81c9-2c03adb10125")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MEASURE_VBAT_EN" output
+			(at 220.726 111.252 180)
+			(uuid "b1a3d538-b21f-4c9f-a08c-7a9c152ee9b4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9215,6 +3766,159 @@
 			(project "DJI_RC_N1_ESP32"
 				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 28.448)
+		(size 30.734 19.558)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e2303512-9f41-4586-8712-2466ed73b42a")
+		(property "Sheetname" "Bottom USB connector"
+			(at 33.782 42.164 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb connector.kicad_sch"
+			(at 30.48 48.5906 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "USB_DN" bidirectional
+			(at 61.214 43.688 0)
+			(uuid "59d7231a-fca9-4db8-adcf-d92feda5cb3c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_DP" bidirectional
+			(at 61.214 45.974 0)
+			(uuid "97e839c3-ec68-4c13-ad51-4d2b55e486c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VUSB" bidirectional
+			(at 61.214 30.734 0)
+			(uuid "f0f6736e-a37c-401c-ac40-3c77e9f98213")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "DJI_RC_N1_ESP32"
+				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 128.778 103.378)
+		(size 21.59 21.844)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e99946fa-49a7-4844-a7e9-341063393bf8")
+		(property "Sheetname" "Switchable VBAT measurement"
+			(at 106.68 99.822 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "switchable vbat measurement.kicad_sch"
+			(at 128.778 120.2186 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "AN_MEAS" output
+			(at 150.368 114.554 0)
+			(uuid "d03fab94-a83d-4b66-908c-16f163891af3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MEAS_EN" input
+			(at 150.368 111.252 0)
+			(uuid "a27d1860-fd81-4452-9931-33f80b164f3a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VIN" input
+			(at 140.462 103.378 90)
+			(uuid "ea32bb5a-dd3f-4744-b2bb-4044c3675f96")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "DJI_RC_N1_ESP32"
+				(path "/3e40f4ef-a1c4-4611-8916-4daf21f32461"
+					(page "7")
 				)
 			)
 		)

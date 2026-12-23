@@ -719,7 +719,7 @@
         "uuid": "3e40f4ef-a1c4-4611-8916-4daf21f32461"
       }
     ],
-    "used_designators": "#PWR2-3,#PWR5,#PWR14-15,#PWR17,#PWR23-24,#PWR26-32,#PWR37-42,#PWR45-55,#PWR130,C1-6,C8,C14-15,D5-7,J1-2,J5,J_BAT_L1,J_BAT_R1,J_BOOT_TRIGGER1,J_LEFT_STICK1,J_RIGHT_STICK1,J_ZOOM1,L1,LS1,NT1-2,Q1-5,R6-10,R13-18,R20-24,R26-27,S1,SW1-2,SW6,SW_BOOT1,SW_LAND1,SW_MODE1,SW_PWR1,U3,U16",
+    "used_designators": "#PWR1-9,#PWR12-32,#PWR37-42,#PWR45-59,#PWR130,#SYM3-5,BT1-2,C1-8,C14-16,D1-7,H1-6,J1-2,J4-5,J_BAT_L1,J_BAT_R1,J_BOOT_TRIGGER1,J_LEFT_STICK1,J_RIGHT_STICK1,J_ZOOM1,L1,LS1,NT1-2,Q1-7,R1-10,R13-18,R20-32,S1,SW1-2,SW6,SW_BOOT1,SW_LAND1,SW_MODE1,SW_PWR1,U3-4,U16",
     "variants": []
   },
   "sheets": [
@@ -729,11 +729,27 @@
     ],
     [
       "9ea93403-e75c-49e0-ba45-64552c0c634a",
-      "ESP"
+      "ESP32-S3-WROOM"
     ],
     [
       "6ed98995-28e6-46a6-b764-a55ecfd60cb8",
-      "Charger and +3.3 DCDC"
+      "TPS631000 based buck boost"
+    ],
+    [
+      "e2303512-9f41-4586-8712-2466ed73b42a",
+      "Bottom USB connector"
+    ],
+    [
+      "6addc43e-1d8b-4ddf-adb2-6f40db716505",
+      "MCP73833 based charger"
+    ],
+    [
+      "6a803b1c-33e7-4c2c-84a1-6972af71f6b7",
+      "Board connectors and other peripherals"
+    ],
+    [
+      "e99946fa-49a7-4844-a7e9-341063393bf8",
+      "Switchable VBAT measurement"
     ]
   ],
   "text_variables": {},

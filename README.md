@@ -6,7 +6,10 @@ This is a replacement PCB to the DJI RC-N1 (RC231) built around an ESP32-S3 WROO
 
 Desiged in Kicad 10
 
-Firmware built with PlatformIO
+![Schematic](https://github.com/martonmiklos/DJI_RC_N1_ESP32/blob/master/schematic.png?raw=true)
+
+
+Firmware built with PlatformIO, for capabilities see [README.md](https://github.com/martonmiklos/DJI_RC_N1_ESP32/blob/master/fw/README.md?raw=true) in fw folder
 
 ### Supported gadgets:
 
