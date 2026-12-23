@@ -4,6 +4,8 @@
 
 // Button bits of the gamepad reports
 //  1 FN, 2 camera change, 3 shoot, 4 landing, 5 power, 6 cine, 7 normal, 8 sport
+#define PAD_BUTTON_COUNT 8
+
 // Axes (USB and BLE, in Linux joystick order):
 //  0 X = -AD0, 1 Y = AD1, 2 Z = -AD3, 3 Rx = AD2, 4 Ry = zoom
 //  (measured on the board: left and up are negative)

@@ -13,11 +13,11 @@ static uint8_t REPORT_MAP[] = {
     0x85, REPORT_ID,   //   Report ID
     0x05, 0x09,        //   Usage Page (Button)
     0x19, 0x01,        //   Usage Minimum (1)
-    0x29, 0x10,        //   Usage Maximum (16)
+    0x29, PAD_BUTTON_COUNT,
     0x15, 0x00,        //   Logical Minimum (0)
     0x25, 0x01,        //   Logical Maximum (1)
     0x75, 0x01,        //   Report Size (1)
-    0x95, 0x10,        //   Report Count (16)
+    0x95, PAD_BUTTON_COUNT,
     0x81, 0x02,        //   Input (Data, Var, Abs)
     0x05, 0x01,        //   Usage Page (Generic Desktop)
     0x09, 0x30,        //   Usage (X)
@@ -34,9 +34,10 @@ static uint8_t REPORT_MAP[] = {
 };
 
 struct __attribute__((packed)) PadReport {
-    uint16_t buttons;
-    int16_t  x, y, z, rx, ry;
+    uint8_t buttons;
+    int16_t x, y, z, rx, ry;
 };
+static_assert(PAD_BUTTON_COUNT == 8, "PadReport assumes 8 buttons");
 
 static NimBLEServer*         s_server = nullptr;
 static NimBLEHIDDevice*      s_hid = nullptr;
@@ -114,7 +115,7 @@ void bleGamepadUpdate(const Controls& c, uint8_t batteryPct)
     if (!bleGamepadConnected() || !s_input) return;
 
     PadReport r;
-    r.buttons = (uint16_t)c.buttons;
+    r.buttons = (uint8_t)c.buttons;
     PadAxes a = padAxes(c);
     r.x  = toI16(a.x);
     r.y  = toI16(a.y);
